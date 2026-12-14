@@ -1,0 +1,1790 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RYP-FIN-SATHI | देवेश कुमार देवांगन - GroMo Certified Digital Financial Advisor (रायपुर, छ.ग.)</title>
+    <meta name="description" content="RYP-FIN-SATHI - देवेश कुमार देवांगन (GroMo Certified Digital Financial Advisor, रायपुर, छत्तीसगढ़)। क्रेडिट कार्ड, सिक्योर्ड कार्ड, सेविंग बैंक अकाउंट, डिमैट, पर्सनल व बिजनेस लोन, क्रेडिट लाइन, इन्वेस्टमेंट कैटलॉग, पात्रता इंडेक्स और क्रेडिट स्कोर जांच।">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Devanagari -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif;
+        }
+        .view-section {
+            display: none;
+            animation: fadeIn 0.25s ease-in-out;
+        }
+        .view-section.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- ===================================================================== -->
+    <!-- STICKY HEADER WITH GROMO LOGO, RYP-FIN-SATHI & CREDIT SCORE LINK      -->
+    <!-- ===================================================================== -->
+    <header class="bg-slate-950 text-white shadow-lg sticky top-0 z-50 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap justify-between items-center gap-3">
+            <!-- Brand & Crisp Inline SVG GroMo Logo -->
+            <div class="flex items-center space-x-3 cursor-pointer group" onclick="switchView('home')">
+                <div class="bg-white px-2.5 py-1.5 rounded-xl flex items-center shadow-md group-hover:scale-105 transition-transform">
+                    <svg class="h-7 w-auto" viewBox="0 0 158 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GroMo Certified Logo">
+                        <rect x="2" y="4" width="34" height="34" rx="9" fill="#0F172A"/>
+                        <path d="M19 11C13.477 11 9 15.477 9 21C9 26.523 13.477 31 19 31C23.5 31 27.2 28.1 28.5 24H21V20H32.5V21C32.5 28.456 26.456 34.5 19 34.5C11.544 34.5 5.5 28.456 5.5 21C5.5 13.544 11.544 7.5 19 7.5C23.2 7.5 26.9 9.4 29.4 12.4L26.2 15.1C24.5 12.6 21.9 11 19 11Z" fill="#10B981"/>
+                        <circle cx="24" cy="16" r="2.8" fill="#F59E0B"/>
+                        <text x="42" y="28" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">Gro</text>
+                        <text x="84" y="28" fill="#059669" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">Mo</text>
+                        <rect x="123" y="10" width="30" height="12" rx="4" fill="#D1FAE5"/>
+                        <text x="126.5" y="18.5" fill="#065F46" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="7.2">CERTIFIED</text>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-lg sm:text-xl font-extrabold tracking-wide text-white">RYP-FIN-SATHI</span>
+                        <span class="hidden sm:inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-[10px] font-bold px-2 py-0.5 rounded-full">GroMo Partner</span>
+                    </div>
+                    <p class="text-xs text-amber-300 font-medium">देवेश कुमार देवांगन | GroMo Certified Digital Financial Advisor (रायपुर, छ.ग.)</p>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden xl:flex items-center space-x-5 text-sm font-semibold text-slate-200">
+                <button onclick="navigateToSection('top')" class="hover:text-amber-400 transition">होम</button>
+                <button onclick="navigateToSection('categories-section')" class="hover:text-amber-400 transition">8 प्रमुख सेवाएं</button>
+                <button onclick="navigateToSection('eligibility-index-section')" class="hover:text-amber-400 transition flex items-center gap-1.5 text-emerald-300">
+                    <i class="fas fa-clipboard-check text-xs"></i> पात्रता इंडेक्स
+                </button>
+                <button onclick="navigateToSection('about-advisor-section')" class="hover:text-amber-400 transition">परिचय</button>
+                <button onclick="navigateToSection('inquiry-form-section')" class="hover:text-amber-400 transition">संपर्क / आवेदन</button>
+            </nav>
+
+            <!-- Header Credit Score Link, Contact & WhatsApp CTA -->
+            <div class="flex items-center gap-2 sm:gap-2.5">
+                <a id="credit-score-link" href="https://example.com/check-credit-score" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center bg-amber-400 hover:bg-amber-300 text-slate-950 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold shadow-md transition">
+                    <i class="fas fa-gauge-high mr-1.5 text-slate-900"></i> क्रेडिट स्कोर चेक करें
+                </a>
+                <a href="tel:+916263460390" class="hidden sm:inline-flex items-center bg-slate-800 hover:bg-slate-700 text-white px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 transition">
+                    <i class="fas fa-phone-alt mr-1.5 text-amber-400"></i> 6263460390
+                </a>
+                <a href="https://wa.me/916263460390?text=नमस्ते%20देवेश%20जी,%20मुझे%20RYP-FIN-SATHI%20के%20माध्यम%20से%20वित्तीय%20सेवाओं%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center shadow-md transition">
+                    <i class="fab fa-whatsapp mr-1.5 text-base sm:text-lg"></i> WhatsApp सहायता
+                </a>
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="मोबाइल मेनू" class="xl:hidden bg-slate-800 hover:bg-slate-700 p-2 rounded-xl border border-slate-700 text-white">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation (Includes Credit Score Check Link) -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-slate-900 border-t border-slate-800 px-4 py-3 space-y-2 text-sm font-semibold">
+            <a href="https://example.com/check-credit-score" data-credit-score-url target="_blank" rel="noopener noreferrer" onclick="toggleMobileMenu()" class="flex items-center justify-between w-full py-2.5 px-3.5 rounded-xl bg-amber-400 text-slate-950 font-extrabold shadow">
+                <span><i class="fas fa-gauge-high mr-2"></i>क्रेडिट स्कोर चेक करें (Free CIBIL Check)</span>
+                <i class="fas fa-external-link-alt text-xs"></i>
+            </a>
+            <button onclick="navigateToSection('top'); toggleMobileMenu();" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-800">होम</button>
+            <button onclick="navigateToSection('categories-section'); toggleMobileMenu();" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-800">8 प्रमुख सेवाएं</button>
+            <button onclick="navigateToSection('eligibility-index-section'); toggleMobileMenu();" class="block w-full text-left py-2 px-3 rounded-lg bg-emerald-950/70 text-emerald-300 hover:bg-slate-800">पात्रता इंडेक्स (Eligibility Index)</button>
+            <button onclick="navigateToSection('about-advisor-section'); toggleMobileMenu();" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-800">परिचय (About Advisor)</button>
+            <button onclick="navigateToSection('inquiry-form-section'); toggleMobileMenu();" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-800">संपर्क / आवेदन</button>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN CONTENT AREA                                                     -->
+    <!-- ===================================================================== -->
+    <main class="flex-grow">
+
+        <!-- ================================================================= -->
+        <!-- VIEW 1: MAIN HOME PAGE                                            -->
+        <!-- ================================================================= -->
+        <div id="view-home" class="view-section active">
+
+            <!-- Hero Section with Prominent Credit Score Check Button -->
+            <section class="bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white py-14 sm:py-20 px-4">
+                <div class="max-w-5xl mx-auto text-center">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full mb-6 shadow">
+                        <i class="fas fa-certificate text-amber-400"></i>
+                        <span>GroMo Certified Digital Financial Advisor — रायपुर, छत्तीसगढ़</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 leading-tight tracking-tight">
+                        <span class="text-amber-400">RYP-FIN-SATHI</span> — विश्वसनीय डिजिटल वित्तीय परामर्श व सेवाएं
+                    </h1>
+
+                    <p class="text-base sm:text-xl text-indigo-100 font-medium mb-3">
+                        सलाहकार: <strong class="text-white underline decoration-emerald-400 decoration-2 underline-offset-4">देवेश कुमार देवांगन</strong> | GroMo Certified Digital Financial Advisor (रायपुर, छत्तीसगढ़)
+                    </p>
+
+                    <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+                        क्रेडिट कार्ड, सिक्योर्ड कार्ड, सेविंग बैंक अकाउंट, डिमैट अकाउंट, पर्सनल लोन, बिजनेस लोन, क्रेडिट लाइन और इन्वेस्टमेंट के लिए 100% पारदर्शी व पेपरलेस डिजिटल आवेदन सहायता।
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-3.5 sm:gap-4">
+                        <a href="#categories-section" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold px-7 py-3.5 rounded-2xl shadow-xl transition flex items-center justify-center text-sm sm:text-base border border-indigo-400/30">
+                            <i class="fas fa-th-large mr-2"></i> उत्पाद श्रेणियां देखें
+                        </a>
+                        <a href="#inquiry-form-section" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-3.5 rounded-2xl shadow-xl transition flex items-center justify-center text-sm sm:text-base">
+                            <i class="fas fa-headset mr-2"></i> सलाहकार से जुड़ें
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4 Prominent Trust Badges Section -->
+            <section class="bg-white py-10 px-4 border-b border-slate-200 shadow-sm">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <!-- Badge 1 -->
+                    <div class="flex items-start space-x-4 p-5 bg-indigo-50/80 border border-indigo-100 rounded-2xl">
+                        <div class="bg-indigo-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-xl shrink-0 shadow">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base">प्रमाणित एडवाइजर</h3>
+                            <p class="text-[11px] font-semibold text-indigo-700">GroMo Certified Advisor</p>
+                            <p class="text-xs text-slate-600 mt-1">देवेश कुमार देवांगन — रायपुर, छत्तीसगढ़</p>
+                        </div>
+                    </div>
+
+                    <!-- Badge 2 -->
+                    <div class="flex items-start space-x-4 p-5 bg-emerald-50/80 border border-emerald-100 rounded-2xl">
+                        <div class="bg-emerald-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-xl shrink-0 shadow">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base">अधिकृत GroMo पार्टनर</h3>
+                            <p class="text-[11px] font-semibold text-emerald-700">Authorized GroMo Partner</p>
+                            <p class="text-xs text-slate-600 mt-1">सत्यापित डिजिटल रेफरल व पारदर्शी प्रक्रिया</p>
+                        </div>
+                    </div>
+
+                    <!-- Badge 3 -->
+                    <div class="flex items-start space-x-4 p-5 bg-amber-50/80 border border-amber-100 rounded-2xl">
+                        <div class="bg-amber-500 text-slate-950 w-12 h-12 rounded-xl flex items-center justify-center text-xl shrink-0 shadow">
+                            <i class="fas fa-indian-rupee-sign"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base">₹0 अग्रिम शुल्क</h3>
+                            <p class="text-[11px] font-semibold text-amber-800">Zero Upfront Consultation Fee</p>
+                            <p class="text-xs text-slate-600 mt-1">परामर्श या आवेदन सहायता के लिए कोई शुल्क नहीं</p>
+                        </div>
+                    </div>
+
+                    <!-- Badge 4 -->
+                    <div class="flex items-start space-x-4 p-5 bg-teal-50/80 border border-teal-100 rounded-2xl">
+                        <div class="bg-teal-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-xl shrink-0 shadow">
+                            <i class="fas fa-building-columns"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base">25+ बैंक पार्टनर्स</h3>
+                            <p class="text-[11px] font-semibold text-teal-700">25+ Bank & NBFC Partners</p>
+                            <p class="text-xs text-slate-600 mt-1">Axis, HDFC, Kotak, IDFC, IndusInd, SBM व अन्य</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================================= -->
+            <!-- 8 MAJOR PRODUCT CATEGORIES GRID                               -->
+            <!-- ============================================================= -->
+            <section id="categories-section" class="py-16 px-4 max-w-7xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">संपूर्ण उत्पाद सूची</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">8 प्रमुख उत्पाद श्रेणियां</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2">किसी भी श्रेणी पर क्लिक करें और उसका अपडेटेड समर्पित कैटलॉग पेज खोलें।</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                    <!-- 1. क्रेडिट कार्ड (Credit Card) -->
+                    <div onclick="openCatalog('cc')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-indigo-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-indigo-100 text-indigo-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-indigo-600 group-hover:text-white transition">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full">श्रेणी 01 • 14 कार्ड्स</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">1. क्रेडिट कार्ड (Credit Card)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">Axis My Zone Visa, Axis Neo, BOB, CheQ AU, HDFC Pixel Play, IndusInd Tiger & Platinum RuPay, Jupiter, Kiwi PNB, Kotak League, LIC Axis, RBL ShopRite, Scapia Federal व Yes Bank Novio Dual कार्ड्स।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-indigo-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (14 कार्ड्स)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 2. सिक्योर्ड कार्ड (Secured Card) -->
+                    <div onclick="openCatalog('secured')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-amber-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-amber-100 text-amber-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-amber-500 group-hover:text-white transition">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <span class="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full">श्रेणी 02 • 4 कार्ड्स</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">2. सिक्योर्ड कार्ड (Secured Card)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">SBM Novio Credit Card, IDFC Hello Cashback Credit Card, Axis Bank My Zone Visa Credit Card और Axis Bank Indian Oil Visa Credit Card (FD-आधारित सुरक्षित विकल्प)।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-amber-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (4 कार्ड्स)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 3. सेविंग बैंक अकाउंट (Saving Bank A/C) -->
+                    <div onclick="openCatalog('sa')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-emerald-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-emerald-100 text-emerald-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-emerald-600 group-hover:text-white transition">
+                                    <i class="fas fa-piggy-bank"></i>
+                                </div>
+                                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">श्रेणी 03 • 3 खाते</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">3. सेविंग बैंक अकाउंट (Saving Bank A/C)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">Kotak Classic Account, Airtel Payments Bank और Jio Payments Bank में घर बैठे त्वरित डिजिटल वीडियो KYC बचत खाता खोलें।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-emerald-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (3 खाते)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 4. डिमैट अकाउंट (Demat A/C) -->
+                    <div onclick="openCatalog('demat')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-purple-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-purple-100 text-purple-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-purple-600 group-hover:text-white transition">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <span class="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full">श्रेणी 04 • 3 ब्रोकर्स</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">4. डिमैट अकाउंट (Demat A/C)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">Angel One, Upstox और Paytm Money / Dhan के साथ शेयर बाजार, IPO, स्टॉक्स व म्यूचुअल फंड निवेश के लिए पेपरलेस डिमैट अकाउंट।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-purple-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 5. पर्सनल लोन (Personal Loan) -->
+                    <div onclick="openCatalog('ploan')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-blue-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-blue-100 text-blue-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-blue-600 group-hover:text-white transition">
+                                    <i class="fas fa-hand-holding-dollar"></i>
+                                </div>
+                                <span class="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">श्रेणी 05 • 7 ऋणदाता</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">5. पर्सनल लोन (Personal Loan)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">Poonawalla Fincorp, Moneyview, Hero Instant Personal Loan, KreditBee, Kissht, BharatPe और IDFC FIRST Bank Personal Loan।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-blue-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (7 विकल्प)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 6. बिजनेस लोन (Business Loan) -->
+                    <div onclick="openCatalog('bloan')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-rose-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-rose-100 text-rose-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-rose-600 group-hover:text-white transition">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <span class="text-xs font-bold text-rose-700 bg-rose-50 px-3 py-1 rounded-full">श्रेणी 06 • MSME ऋण</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">6. बिजनेस लोन (Business Loan)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">CLICKPE BUSINESS LOAN (Powered by Muthoot Finance) — व्यापार विस्तार व कार्यशील पूंजी के लिए भरोसेमंद MSME बिजनेस लोन।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-rose-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 7. क्रेडिट लाइन (Credit Line) -->
+                    <div onclick="openCatalog('cline')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-teal-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-teal-100 text-teal-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-teal-600 group-hover:text-white transition">
+                                    <i class="fas fa-wallet"></i>
+                                </div>
+                                <span class="text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full">श्रेणी 07 • 3 विकल्प</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">7. क्रेडिट लाइन (Credit Line)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">Bajaj Finserv Insta EMI Card, HDFC Smart EMI और BharatPe Credit Line on UPI — इंस्टेंट शॉपिंग व UPI क्रेडिट लिमिट सुविधा।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-teal-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (3 विकल्प)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+
+                    <!-- 8. इन्वेस्टमेंट (Investment) -->
+                    <div onclick="openCatalog('invest')" class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200 hover:border-cyan-400 transition-all cursor-pointer flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="bg-cyan-100 text-cyan-700 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl group-hover:bg-cyan-600 group-hover:text-white transition">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <span class="text-xs font-bold text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full">श्रेणी 08 • 6 विकल्प</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">8. इन्वेस्टमेंट (Investment)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">BharatPe Fixed Deposit, ICICI Prudential Mutual Fund, SBM Novio Credit Card, Axis Mutual Fund, UTI Mutual Fund और Equitas FD।</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-cyan-600 font-bold text-sm">
+                            <span>कैटलॉग पेज खोलें (6 विकल्प)</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================================= -->
+            <!-- ELIGIBILITY & DOCUMENT INDEX SECTION (पात्रता एवं दस्तावेज़ इंडेक्स) -->
+            <!-- ============================================================= -->
+            <section id="eligibility-index-section" class="bg-slate-100 py-16 px-4 border-y border-slate-200">
+                <div class="max-w-7xl mx-auto">
+                    <div class="text-center max-w-3xl mx-auto mb-10">
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-3.5 py-1 rounded-full">
+                            पात्रता मार्गदर्शन • Eligibility Index
+                        </span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">
+                            पात्रता एवं दस्तावेज़ इंडेक्स (Eligibility & Document Index)
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2">
+                            आवेदन करने से पहले सभी 8 वित्तीय उत्पाद श्रेणियों की न्यूनतम आयु, आय/टर्नओवर, अपेक्षित CIBIL स्कोर और आवश्यक KYC दस्तावेजों की जांच करें।
+                        </p>
+                    </div>
+
+                    <!-- Interactive Quick Eligibility Checker (त्वरित पात्रता जाँचक) -->
+                    <div class="bg-white rounded-3xl shadow-md border border-indigo-100 p-6 sm:p-8 mb-10">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-4 border-b border-slate-100">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-extrabold text-slate-950 flex items-center gap-2">
+                                    <span class="bg-emerald-600 text-white w-8 h-8 rounded-lg inline-flex items-center justify-center text-sm">
+                                        <i class="fas fa-sliders"></i>
+                                    </span>
+                                    त्वरित पात्रता जाँचक (Quick Eligibility Checker)
+                                </h3>
+                                <p class="text-xs sm:text-sm text-slate-500 mt-1">अपनी आयु, रोजगार प्रकार, मासिक आय और CIBIL रेंज चुनकर तुरंत उपयुक्त उत्पाद देखें</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+                            <div>
+                                <label for="eligAge" class="block text-xs font-bold text-slate-700 mb-1.5">1. आयु वर्ग (Age Group)</label>
+                                <select id="eligAge" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                                    <option value="18-20">18 - 20 वर्ष</option>
+                                    <option value="21-60" selected>21 - 60 वर्ष</option>
+                                    <option value="60+">60 वर्ष से अधिक</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="eligEmp" class="block text-xs font-bold text-slate-700 mb-1.5">2. रोजगार प्रकार (Employment)</label>
+                                <select id="eligEmp" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                                    <option value="salaried" selected>नौकरीपेशा (Salaried)</option>
+                                    <option value="self">स्व-रोजगार / प्रोफेशनल (Self-Employed)</option>
+                                    <option value="business">व्यापारी / MSME (Business)</option>
+                                    <option value="student">छात्र / गृहिणी (Student / Homemaker)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="eligIncome" class="block text-xs font-bold text-slate-700 mb-1.5">3. मासिक आय (Monthly Income)</label>
+                                <select id="eligIncome" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                                    <option value="0-15k">₹15,000 से कम / शून्य</option>
+                                    <option value="15k-25k" selected>₹15,000 - ₹25,000</option>
+                                    <option value="25k-50k">₹25,000 - ₹50,000</option>
+                                    <option value="50k+">₹50,000 से अधिक</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="eligCibil" class="block text-xs font-bold text-slate-700 mb-1.5">4. CIBIL स्कोर रेंज</label>
+                                <select id="eligCibil" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm bg-slate-50 focus:bg-white focus:ring-2 focus:ring-indigo-500 outline-none">
+                                    <option value="new">नया / कोई इतिहास नहीं (New to Credit)</option>
+                                    <option value="650-720">650 - 720 (औसत)</option>
+                                    <option value="725+" selected>725+ (उत्तम)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <button type="button" onclick="checkQuickEligibility()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 px-4 rounded-xl text-sm shadow transition flex items-center justify-center gap-2">
+                                    <i class="fas fa-search"></i> पात्रता जांचें
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Eligibility Result Area -->
+                        <div id="eligibilityResultBox" class="mt-6 pt-5 border-t border-slate-100">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                <span class="text-sm font-extrabold text-emerald-800 flex items-center gap-2">
+                                    <i class="fas fa-check-circle text-emerald-600"></i>
+                                    <span id="eligResultHeading">आपकी प्रोफाइल के लिए अनुशंसित उत्पाद:</span>
+                                </span>
+                            </div>
+                            <div id="eligResultCards" class="flex flex-wrap gap-2.5">
+                                <!-- Populated via JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Comprehensive 8-Category Eligibility & Document Index Table -->
+                    <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+                        <div class="bg-slate-950 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+                            <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+                                <i class="fas fa-table-list text-amber-400"></i>
+                                संपूर्ण 8 श्रेणियों का पात्रता एवं दस्तावेज़ इंडेक्स (Eligibility & Document Index Matrix)
+                            </h3>
+                            <span class="text-xs text-slate-300">किसी भी पंक्ति के 'कैटलॉग देखें' पर क्लिक करें</span>
+                        </div>
+
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse min-w-[840px]">
+                                <thead>
+                                    <tr class="bg-slate-100 text-slate-800 text-xs sm:text-sm font-extrabold border-b border-slate-200">
+                                        <th class="py-3.5 px-4">उत्पाद श्रेणी (Product Category)</th>
+                                        <th class="py-3.5 px-4">न्यूनतम आयु (Min Age)</th>
+                                        <th class="py-3.5 px-4">आय / टर्नओवर (Income / Turnover)</th>
+                                        <th class="py-3.5 px-4">अपेक्षित CIBIL स्कोर</th>
+                                        <th class="py-3.5 px-4">आवश्यक दस्तावेज़ (Required Documents)</th>
+                                        <th class="py-3.5 px-4 text-center">कैटलॉग</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200 text-xs sm:text-sm text-slate-700">
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">1. क्रेडिट कार्ड (14 कार्ड्स)</td>
+                                        <td class="py-3.5 px-4">21 - 60 वर्ष</td>
+                                        <td class="py-3.5 px-4">₹15,000+ / माह (नौकरी) या ITR ₹3L+ (स्व-रोजगार)</td>
+                                        <td class="py-3.5 px-4"><span class="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full text-xs">725+ (या प्री-अप्रूव्ड)</span></td>
+                                        <td class="py-3.5 px-4">PAN कार्ड, आधार कार्ड (मोबाइल लिंक), सैलरी स्लिप / बैंक स्टेटमेंट या ITR</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('cc')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">2. सिक्योर्ड कार्ड (SBM Novio, IDFC Hello, Axis FD)</td>
+                                        <td class="py-3.5 px-4">18 - 70 वर्ष</td>
+                                        <td class="py-3.5 px-4">आय प्रमाण अनिवार्य नहीं (FD ₹2,000 - ₹15,000+ आधारित)</td>
+                                        <td class="py-3.5 px-4"><span class="bg-amber-100 text-amber-800 font-bold px-2.5 py-0.5 rounded-full text-xs">नया / कम CIBIL मान्य</span></td>
+                                        <td class="py-3.5 px-4">PAN कार्ड, आधार कार्ड (मोबाइल लिंक), FD हेतु बचत खाता</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('secured')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">3. सेविंग बैंक A/C (Kotak, Airtel, Jio)</td>
+                                        <td class="py-3.5 px-4">18+ वर्ष (भारतीय निवासी)</td>
+                                        <td class="py-3.5 px-4">कोई आय सीमा नहीं (छात्र, गृहिणी व नौकरीपेशा सभी पात्र)</td>
+                                        <td class="py-3.5 px-4"><span class="bg-slate-100 text-slate-700 font-bold px-2.5 py-0.5 rounded-full text-xs">आवश्यक नहीं</span></td>
+                                        <td class="py-3.5 px-4">मूल PAN कार्ड, आधार कार्ड (OTP हेतु मोबाइल नंबर लिंक), वीडियो KYC</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('sa')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">4. डिमैट अकाउंट (Angel One, Upstox, Dhan)</td>
+                                        <td class="py-3.5 px-4">18+ वर्ष</td>
+                                        <td class="py-3.5 px-4">इक्विटी/IPO हेतु न्यूनतम आय अनिवार्य नहीं (F&O हेतु आय प्रमाण)</td>
+                                        <td class="py-3.5 px-4"><span class="bg-slate-100 text-slate-700 font-bold px-2.5 py-0.5 rounded-full text-xs">आवश्यक नहीं</span></td>
+                                        <td class="py-3.5 px-4">PAN कार्ड, आधार कार्ड, सक्रिय बैंक खाता (कैंसल चेक/स्टेटमेंट), हस्ताक्षर</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('demat')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">5. पर्सनल लोन (Poonawalla, Moneyview, Hero, KreditBee, Kissht, BharatPe, IDFC)</td>
+                                        <td class="py-3.5 px-4">21 - 58 वर्ष</td>
+                                        <td class="py-3.5 px-4">न्यूनतम ₹13,500 - ₹20,000 / माह नियमित आय</td>
+                                        <td class="py-3.5 px-4"><span class="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full text-xs">680 - 730+ अनुशंसित</span></td>
+                                        <td class="py-3.5 px-4">PAN, आधार, 3-6 माह का बैंक स्टेटमेंट, सैलरी स्लिप / ITR</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('ploan')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">6. बिजनेस लोन (ClickPe - Muthoot Finance)</td>
+                                        <td class="py-3.5 px-4">22 - 65 वर्ष</td>
+                                        <td class="py-3.5 px-4">न्यूनतम 1-2 वर्ष का व्यापार अनुभव व नियमित टर्नओवर</td>
+                                        <td class="py-3.5 px-4"><span class="bg-emerald-100 text-emerald-800 font-bold px-2.5 py-0.5 rounded-full text-xs">700+ अनुशंसित</span></td>
+                                        <td class="py-3.5 px-4">PAN, आधार, GST / उद्यम रजिस्ट्रेशन, 6-12 माह का बैंक स्टेटमेंट</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('bloan')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">7. क्रेडिट लाइन (Bajaj Insta EMI, HDFC Smart EMI, BharatPe UPI)</td>
+                                        <td class="py-3.5 px-4">21 - 60 वर्ष</td>
+                                        <td class="py-3.5 px-4">न्यूनतम ₹15,000 / माह आय या सक्रिय मर्चेंट/बैंक प्रोफाइल</td>
+                                        <td class="py-3.5 px-4"><span class="bg-teal-100 text-teal-800 font-bold px-2.5 py-0.5 rounded-full text-xs">700+ (या प्री-अप्रूव्ड)</span></td>
+                                        <td class="py-3.5 px-4">PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक खाता व e-Mandate</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('cline')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-indigo-50/40 transition">
+                                        <td class="py-3.5 px-4 font-bold text-slate-950">8. इन्वेस्टमेंट (BharatPe FD, ICICI Pru, SBM Novio, Axis MF, UTI MF, Equitas FD)</td>
+                                        <td class="py-3.5 px-4">18+ वर्ष</td>
+                                        <td class="py-3.5 px-4">₹100 / ₹500 SIP या ₹1,000+ FD से शुरुआत संभव</td>
+                                        <td class="py-3.5 px-4"><span class="bg-slate-100 text-slate-700 font-bold px-2.5 py-0.5 rounded-full text-xs">आवश्यक नहीं</span></td>
+                                        <td class="py-3.5 px-4">PAN कार्ड, आधार कार्ड (KYC पूर्ण), बचत बैंक खाता (UPI/NetBanking)</td>
+                                        <td class="py-3.5 px-4 text-center">
+                                            <button onclick="openCatalog('invest')" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg transition">देखें →</button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="bg-amber-50 px-6 py-3 text-xs text-amber-900 border-t border-amber-100 flex items-center gap-2">
+                            <i class="fas fa-info-circle text-amber-600"></i>
+                            <span>नोट: उपरोक्त पात्रता मानदंड सामान्य दिशानिर्देश हैं। अंतिम पात्रता, ब्याज दर और क्रेडिट सीमा संबंधित बैंक या NBFC की नीतियों पर निर्भर करती है।</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================================= -->
+            <!-- ADVISOR INTRODUCTION SECTION (परिचय - देवेश कुमार देवांगन)       -->
+            <!-- ============================================================= -->
+            <section id="about-advisor-section" class="bg-white py-16 px-4 border-b border-slate-200">
+                <div class="max-w-5xl mx-auto bg-gradient-to-br from-slate-50 to-indigo-50/60 border border-indigo-100 rounded-3xl p-6 sm:p-10 shadow-sm">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-3xl bg-slate-950 text-white flex flex-col items-center justify-center shrink-0 shadow-lg border-4 border-amber-400">
+                            <i class="fas fa-user-tie text-4xl text-amber-400 mb-1"></i>
+                            <span class="text-[10px] font-bold tracking-wider uppercase text-emerald-300">GroMo Certified</span>
+                        </div>
+                        <div class="space-y-4 text-center md:text-left">
+                            <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">
+                                <i class="fas fa-award"></i> परिचय (About Your Advisor)
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                                देवेश कुमार देवांगन (Devesh Kumar Dewangan) — <span class="text-indigo-700">RYP-FIN-SATHI</span>
+                            </h3>
+                            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                                नमस्कार! मैं <strong>देवेश कुमार देवांगन</strong> हूँ — <strong>रायपुर, छत्तीसगढ़</strong> से एक <strong>GroMo Certified Digital Financial Advisor</strong>। भारत के अग्रणी फिनटेक प्लेटफॉर्म <strong>GroMo</strong> के माध्यम से मैं आपको देश के 25+ प्रमुख बैंकों, म्यूचुअल फंड हाउस और RBI-पंजीकृत NBFCs के क्रेडिट कार्ड, सिक्योर्ड कार्ड, सेविंग अकाउंट, डिमैट अकाउंट, पर्सनल व बिजनेस लोन, क्रेडिट लाइन और फिक्स्ड डिपॉजिट की पारदर्शी जानकारी व 100% डिजिटल आवेदन मार्गदर्शन प्रदान करता हूँ।
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-indigo-100 pt-3">
+                                <strong>About Me (English):</strong> Hello! I am <strong>Devesh Kumar Dewangan</strong>, a <strong>GroMo Certified Digital Financial Advisor</strong> based in <strong>Raipur, Chhattisgarh</strong>. Associated with India's trusted FinTech platform <strong>GroMo</strong>, I connect individuals and businesses with official Credit Cards, Secured Cards, Savings &amp; Demat Accounts, Personal &amp; Business Loans, Credit Lines, and Investments from 25+ leading banks and NBFCs with 100% transparency and zero consultation fee.
+                            </p>
+                            <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-1 text-xs font-bold">
+                                <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-xl text-slate-800"><i class="fas fa-map-marker-alt text-rose-600 mr-1.5"></i>रायपुर, छत्तीसगढ़</span>
+                                <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-xl text-slate-800"><i class="fas fa-check-circle text-emerald-600 mr-1.5"></i>₹0 अग्रिम शुल्क</span>
+                                <span class="bg-white border border-slate-200 px-3 py-1.5 rounded-xl text-slate-800"><i class="fas fa-phone-alt text-indigo-600 mr-1.5"></i>6263460390</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================================================= -->
+            <!-- LEAD INQUIRY FORM SECTION                                     -->
+            <!-- ============================================================= -->
+            <section id="inquiry-form-section" class="bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 text-white py-16 px-4">
+                <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-8 items-center">
+                    <div class="lg:col-span-2 space-y-4">
+                        <span class="inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-xs font-bold px-3 py-1 rounded-full">सीधी सहायता व परामर्श</span>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold leading-snug">अपनी जरूरत के अनुसार सही उत्पाद चुनें</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            <strong>देवेश कुमार देवांगन</strong> (GroMo Certified Digital Financial Advisor, रायपुर, छत्तीसगढ़) से सीधा मार्गदर्शन प्राप्त करने के लिए नीचे अपना नाम, मोबाइल नंबर, शहर और उत्पाद चुनें।
+                        </p>
+                        <div class="pt-2 space-y-2 text-sm text-indigo-200">
+                            <p><i class="fas fa-phone-alt text-amber-400 mr-2"></i> संपर्क नंबर: <a href="tel:+916263460390" class="underline font-semibold text-white">6263460390</a></p>
+                            <p><i class="fas fa-map-marker-alt text-amber-400 mr-2"></i> रायपुर, छत्तीसगढ़</p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-3 bg-white text-slate-800 rounded-3xl shadow-2xl p-6 sm:p-8">
+                        <h4 class="text-xl font-extrabold text-slate-900 mb-1">लीड इंक्वायरी / कॉल बैक फॉर्म</h4>
+                        <p class="text-xs text-slate-500 mb-6">सबमिट करते ही विवरण प्री-फिल्ड संदेश के साथ WhatsApp पर तैयार होगा</p>
+
+                        <form id="leadForm" onsubmit="handleLeadFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label for="leadName" class="block text-sm font-semibold text-slate-700 mb-1">पूरा नाम <span class="text-rose-500">*</span></label>
+                                <input type="text" id="leadName" required placeholder="अपना पूरा नाम लिखें" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none text-sm">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="leadPhone" class="block text-sm font-semibold text-slate-700 mb-1">मोबाइल नंबर <span class="text-rose-500">*</span></label>
+                                    <input type="tel" id="leadPhone" pattern="[0-9]{10}" maxlength="10" required placeholder="10 अंकों का नंबर (उदा. 6263460390)" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none text-sm">
+                                </div>
+
+                                <div>
+                                    <label for="leadCity" class="block text-sm font-semibold text-slate-700 mb-1">शहर / जिला</label>
+                                    <input type="text" id="leadCity" value="रायपुर, छत्तीसगढ़" placeholder="रायपुर / आपका शहर" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="leadProduct" class="block text-sm font-semibold text-slate-700 mb-1">उत्पाद चुनें <span class="text-rose-500">*</span></label>
+                                <select id="leadProduct" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none text-sm bg-white">
+                                    <optgroup label="प्रमुख 8 उत्पाद श्रेणियां">
+                                        <option value="1. क्रेडिट कार्ड (Credit Card)">1. क्रेडिट कार्ड (Credit Card)</option>
+                                        <option value="2. सिक्योर्ड कार्ड (Secured Card)">2. सिक्योर्ड कार्ड (Secured Card)</option>
+                                        <option value="3. सेविंग बैंक अकाउंट (Saving Bank A/C)">3. सेविंग बैंक अकाउंट (Saving Bank A/C)</option>
+                                        <option value="4. डिमैट अकाउंट (Demat A/C)">4. डिमैट अकाउंट (Demat A/C)</option>
+                                        <option value="5. पर्सनल लोन (Personal Loan)">5. पर्सनल लोन (Personal Loan)</option>
+                                        <option value="6. बिजनेस लोन (Business Loan)">6. बिजनेस लोन (Business Loan)</option>
+                                        <option value="7. क्रेडिट लाइन (Credit Line)">7. क्रेडिट लाइन (Credit Line)</option>
+                                        <option value="8. इन्वेस्टमेंट (Investment)">8. इन्वेस्टमेंट (Investment)</option>
+                                    </optgroup>
+                                    <optgroup label="1. क्रेडिट कार्ड (14 कार्ड्स)">
+                                        <option value="क्रेडिट कार्ड - AXIS BANK MY ZONE VISA CREDIT CARD">AXIS BANK MY ZONE VISA CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - AXIS BANK NEO CREDIT CARD">AXIS BANK NEO CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - BANK OF BARODA CREDIT CARD">BANK OF BARODA CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - CHEQ AU CREDIT CARD">CHEQ AU CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - HDFC BANK PIXEL PLAY CREDIT CARD">HDFC BANK PIXEL PLAY CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - INDUSIND BANK TIGER CREDIT CARD">INDUSIND BANK TIGER CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - INDUSIND PLATINUM RUPAY CREDIT CARD">INDUSIND PLATINUM RUPAY CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - JUPITER RUPAY CREDIT CARD">JUPITER RUPAY CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - KIWI PNB RUPAY CREDIT CARD">KIWI PNB RUPAY CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - KOTAK LEAGUE PLATINUM CREDIT CARD">KOTAK LEAGUE PLATINUM CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - LIC AXIS BANK CREDIT CARD">LIC AXIS BANK CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - RBL SHOPRITE CREDIT CARD">RBL SHOPRITE CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - SCAPIA FEDERAL BANK CREDIT CARD">SCAPIA FEDERAL BANK CREDIT CARD</option>
+                                        <option value="क्रेडिट कार्ड - YES BANK NOVIO DUAL CREDIT CARD">YES BANK NOVIO DUAL CREDIT CARD</option>
+                                    </optgroup>
+                                    <optgroup label="2. सिक्योर्ड क्रेडिट कार्ड (4 कार्ड्स)">
+                                        <option value="सिक्योर्ड कार्ड - SBM NOVIO CREDIT CARD">SBM NOVIO CREDIT CARD</option>
+                                        <option value="सिक्योर्ड कार्ड - IDFC HELLO CASHBACK CREDIT CARD">IDFC HELLO CASHBACK CREDIT CARD</option>
+                                        <option value="सिक्योर्ड कार्ड - AXIS BANK MY ZONE VISA CREDIT CARD">AXIS BANK MY ZONE VISA CREDIT CARD (Secured)</option>
+                                        <option value="सिक्योर्ड कार्ड - AXIS BANK INDIAN OIL VISA CREDIT CARD">AXIS BANK INDIAN OIL VISA CREDIT CARD (Secured)</option>
+                                    </optgroup>
+                                    <optgroup label="3. सेविंग बैंक अकाउंट (3 खाते)">
+                                        <option value="सेविंग बैंक A/C - KOTAK CLASSIC ACCOUNT">KOTAK CLASSIC ACCOUNT</option>
+                                        <option value="सेविंग बैंक A/C - AIRTEL PAYMENTS BANK">AIRTEL PAYMENTS BANK</option>
+                                        <option value="सेविंग बैंक A/C - JIO PAYMENTS BANK">JIO PAYMENTS BANK</option>
+                                    </optgroup>
+                                    <optgroup label="4. डिमैट अकाउंट (Demat A/C)">
+                                        <option value="डिमैट अकाउंट - ANGEL ONE DEMAT ACCOUNT">ANGEL ONE DEMAT ACCOUNT</option>
+                                        <option value="डिमैट अकाउंट - UPSTOX DEMAT ACCOUNT">UPSTOX DEMAT ACCOUNT</option>
+                                        <option value="डिमैट अकाउंट - DHAN / PAYTM MONEY DEMAT ACCOUNT">DHAN / PAYTM MONEY DEMAT ACCOUNT</option>
+                                    </optgroup>
+                                    <optgroup label="5. पर्सनल लोन (7 ऋणदाता)">
+                                        <option value="पर्सनल लोन - POONAWALLA FINCORP PERSONAL LOAN">POONAWALLA FINCORP PERSONAL LOAN</option>
+                                        <option value="पर्सनल लोन - MONEYVIEW PERSONAL LOAN">MONEYVIEW PERSONAL LOAN</option>
+                                        <option value="पर्सनल लोन - HERO INSTANT PERSONAL LOAN">HERO INSTANT PERSONAL LOAN</option>
+                                        <option value="पर्सनल लोन - KREDITBEE">KREDITBEE</option>
+                                        <option value="पर्सनल लोन - KISSHT">KISSHT</option>
+                                        <option value="पर्सनल लोन - BHARATPE">BHARATPE</option>
+                                        <option value="पर्सनल लोन - IDFC FIRST BANK PERSONAL LOAN">IDFC FIRST BANK PERSONAL LOAN</option>
+                                    </optgroup>
+                                    <optgroup label="6. बिजनेस लोन">
+                                        <option value="बिजनेस लोन - CLICKPE BUSINESS LOAN (Powered by Muthoot Finance)">CLICKPE BUSINESS LOAN (Powered by Muthoot Finance)</option>
+                                    </optgroup>
+                                    <optgroup label="7. क्रेडिट लाइन (3 विकल्प)">
+                                        <option value="क्रेडिट लाइन - BAJAJ FINSERV INSTA EMI CARD">BAJAJ FINSERV INSTA EMI CARD</option>
+                                        <option value="क्रेडिट लाइन - HDFC SMART EMI">HDFC SMART EMI</option>
+                                        <option value="क्रेडिट लाइन - BHARATPE CREDIT LINE ON UPI">BHARATPE CREDIT LINE ON UPI</option>
+                                    </optgroup>
+                                    <optgroup label="8. इन्वेस्टमेंट (6 विकल्प)">
+                                        <option value="इन्वेस्टमेंट - BHARATPE FIXED DEPOSIT">BHARATPE FIXED DEPOSIT</option>
+                                        <option value="इन्वेस्टमेंट - ICICI PRUDENTIAL MUTUAL FUND">ICICI PRUDENTIAL MUTUAL FUND</option>
+                                        <option value="इन्वेस्टमेंट - SBM NOVIO CREDIT CARD">SBM NOVIO CREDIT CARD</option>
+                                        <option value="इन्वेस्टमेंट - AXIS MUTUAL FUND">AXIS MUTUAL FUND</option>
+                                        <option value="इन्वेस्टमेंट - UTI MUTUAL FUND">UTI MUTUAL FUND</option>
+                                        <option value="इन्वेस्टमेंट - EQUITAS FD">EQUITAS FD</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center text-sm sm:text-base">
+                                <i class="fab fa-whatsapp mr-2 text-lg"></i> अनुरोध भेजें और WhatsApp पर जुड़ें
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Box -->
+                        <div id="leadConfirmationBox" class="hidden mt-5 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-emerald-900 text-sm">
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-check-circle text-emerald-600 text-xl mt-0.5"></i>
+                                <div>
+                                    <p class="font-bold">धन्यवाद! आपका अनुरोध दर्ज हो गया है।</p>
+                                    <p id="leadConfirmationText" class="text-xs text-emerald-700 mt-1"></p>
+                                    <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="inline-block mt-2 text-xs font-bold text-indigo-700 underline">यहाँ क्लिक करके WhatsApp पर मैसेज भेजें →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================================================================= -->
+        <!-- VIEW 2: DEDICATED CATEGORY CATALOG VIEW                           -->
+        <!-- ================================================================= -->
+        <div id="view-catalog" class="view-section py-10 sm:py-14 px-4 max-w-6xl mx-auto">
+            <!-- Top Navigation: Back to Main Page & Quick Switcher Pills -->
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8 pb-4 border-b border-slate-200">
+                <button onclick="switchView('home')" class="inline-flex items-center bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-4 py-2.5 rounded-xl shadow transition text-sm">
+                    <i class="fas fa-arrow-left mr-2"></i> मुख्य पेज पर वापस जाएं
+                </button>
+
+                <div class="flex flex-wrap gap-1.5 text-xs font-semibold">
+                    <button onclick="openCatalog('cc')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="cc">1. क्रेडिट कार्ड</button>
+                    <button onclick="openCatalog('secured')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="secured">2. सिक्योर्ड कार्ड</button>
+                    <button onclick="openCatalog('sa')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="sa">3. सेविंग A/C</button>
+                    <button onclick="openCatalog('demat')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="demat">4. डिमैट A/C</button>
+                    <button onclick="openCatalog('ploan')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="ploan">5. पर्सनल लोन</button>
+                    <button onclick="openCatalog('bloan')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="bloan">6. बिजनेस लोन</button>
+                    <button onclick="openCatalog('cline')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="cline">7. क्रेडिट लाइन</button>
+                    <button onclick="openCatalog('invest')" class="cat-pill px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-indigo-600 hover:text-white transition" data-cat="invest">8. इन्वेस्टमेंट</button>
+                </div>
+            </div>
+
+            <!-- Catalog Header -->
+            <div class="bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 text-white rounded-3xl p-6 sm:p-8 mb-8 shadow-md">
+                <span id="catalog-badge" class="inline-block bg-amber-400 text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full mb-3">श्रेणी कैटलॉग</span>
+                <h2 id="catalog-title" class="text-2xl sm:text-3xl font-extrabold mb-2">उत्पाद कैटलॉग</h2>
+                <p id="catalog-subtitle" class="text-slate-300 text-sm sm:text-base max-w-3xl">विवरण लोड हो रहा है...</p>
+            </div>
+
+            <!-- Catalog Items Grid -->
+            <div id="catalog-items-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                <!-- Dynamically rendered -->
+            </div>
+
+            <!-- Bottom Back Button -->
+            <div class="mt-10 text-center">
+                <button onclick="switchView('home')" class="inline-flex items-center bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl shadow transition text-sm">
+                    <i class="fas fa-arrow-left mr-2"></i> मुख्य पेज पर वापस जाएं
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- CUSTOM MODAL FOR GROMO REFERRAL LINK PLACEHOLDER PREVIEW              -->
+    <!-- ===================================================================== -->
+    <div id="referralModal" class="hidden fixed inset-0 bg-slate-950/70 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between mb-3">
+                <span class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full">GroMo आधिकारिक आवेदन लिंक</span>
+                <button onclick="closeReferralModal()" class="text-slate-400 hover:text-slate-700 text-lg"><i class="fas fa-times"></i></button>
+            </div>
+            <h4 id="modalProductTitle" class="text-lg font-extrabold text-slate-900 mb-2">उत्पाद आवेदन</h4>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                इस बटन का लिंक प्लेसहोल्डर (<code id="modalLinkCode" class="bg-slate-100 px-1.5 py-0.5 rounded text-indigo-700 text-xs">#gromo-link</code>) अभी सेट है। लाइव वेबसाइट में यहाँ आपका आधिकारिक <strong>GroMo Referral URL</strong> खुलेगा।
+            </p>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+                <a id="modalWaDirect" href="#" target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-2.5 px-4 rounded-xl text-center text-sm transition flex items-center justify-center">
+                    <i class="fab fa-whatsapp mr-2 text-base"></i> WhatsApp पर लिंक मांगें
+                </a>
+                <button onclick="closeReferralModal()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold py-2.5 px-4 rounded-xl text-sm transition">
+                    बंद करें
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER WITH GROMO LOGO, LINKS & COMPREHENSIVE LEGAL DISCLAIMER        -->
+    <!-- ===================================================================== -->
+    <footer class="bg-slate-950 text-slate-300 pt-14 pb-10 px-4 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+                <!-- Column 1: GroMo Logo & Advisor Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-white px-2.5 py-1.5 rounded-xl inline-flex items-center shadow">
+                            <svg class="h-6 w-auto" viewBox="0 0 158 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="GroMo Logo Footer">
+                                <rect x="2" y="4" width="34" height="34" rx="9" fill="#0F172A"/>
+                                <path d="M19 11C13.477 11 9 15.477 9 21C9 26.523 13.477 31 19 31C23.5 31 27.2 28.1 28.5 24H21V20H32.5V21C32.5 28.456 26.456 34.5 19 34.5C11.544 34.5 5.5 28.456 5.5 21C5.5 13.544 11.544 7.5 19 7.5C23.2 7.5 26.9 9.4 29.4 12.4L26.2 15.1C24.5 12.6 21.9 11 19 11Z" fill="#10B981"/>
+                                <circle cx="24" cy="16" r="2.8" fill="#F59E0B"/>
+                                <text x="42" y="28" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">Gro</text>
+                                <text x="84" y="28" fill="#059669" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">Mo</text>
+                                <rect x="123" y="10" width="30" height="12" rx="4" fill="#D1FAE5"/>
+                                <text x="126.5" y="18.5" fill="#065F46" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="7.2">CERTIFIED</text>
+                            </svg>
+                        </div>
+                        <span class="text-white font-extrabold text-lg">RYP-FIN-SATHI</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        <strong>देवेश कुमार देवांगन</strong> — GroMo Certified Digital Financial Advisor (रायपुर, छत्तीसगढ़)। हम भारत के शीर्ष बैंकों और वित्तीय संस्थानों के उत्पादों की सही जानकारी व डिजिटल आवेदन सहायता प्रदान करते हैं।
+                    </p>
+                </div>
+
+                <!-- Column 2: Categories 1-4 -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">उत्पाद श्रेणियां (1 - 4)</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="openCatalog('cc')" class="hover:text-amber-400 transition">1. क्रेडिट कार्ड (Credit Card)</button></li>
+                        <li><button onclick="openCatalog('secured')" class="hover:text-amber-400 transition">2. सिक्योर्ड कार्ड (Secured Card)</button></li>
+                        <li><button onclick="openCatalog('sa')" class="hover:text-amber-400 transition">3. सेविंग बैंक अकाउंट (Saving Bank A/C)</button></li>
+                        <li><button onclick="openCatalog('demat')" class="hover:text-amber-400 transition">4. डिमैट अकाउंट (Demat A/C)</button></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Categories 5-8 & Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">उत्पाद श्रेणियां (5 - 8)</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="openCatalog('ploan')" class="hover:text-amber-400 transition">5. पर्सनल लोन (Personal Loan)</button></li>
+                        <li><button onclick="openCatalog('bloan')" class="hover:text-amber-400 transition">6. बिजनेस लोन (Business Loan)</button></li>
+                        <li><button onclick="openCatalog('cline')" class="hover:text-amber-400 transition">7. क्रेडिट लाइन (Credit Line)</button></li>
+                        <li><button onclick="openCatalog('invest')" class="hover:text-amber-400 transition">8. इन्वेस्टमेंट (Investment)</button></li>
+                        <li><button onclick="navigateToSection('eligibility-index-section')" class="text-emerald-400 hover:text-emerald-300 font-semibold transition">पात्रता इंडेक्स (Eligibility Index)</button></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Details -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">संपर्क विवरण</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><i class="fas fa-user-tie text-amber-400 mr-2.5"></i> देवेश कुमार देवांगन</li>
+                        <li><i class="fas fa-map-marker-alt text-amber-400 mr-2.5"></i> रायपुर, छत्तीसगढ़</li>
+                        <li><i class="fas fa-phone-alt text-amber-400 mr-2.5"></i> <a href="tel:+916263460390" class="hover:text-white font-semibold">6263460390</a></li>
+                        <li><i class="fab fa-whatsapp text-emerald-400 mr-2.5 text-base"></i> <a href="https://wa.me/916263460390?text=नमस्ते%20देवेश%20जी,%20मुझे%20RYP-FIN-SATHI%20से%20संपर्क%20करना%20है।" target="_blank" rel="noopener" class="hover:text-emerald-400">WhatsApp: 6263460390</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Comprehensive Legal / RBI / Partner Disclaimer -->
+            <div class="mt-8 bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 text-xs text-slate-400 leading-relaxed space-y-2.5">
+                <p class="text-amber-400 font-bold text-sm flex items-center">
+                    <i class="fas fa-shield-halved mr-2"></i> विधिक / RBI एवं GroMo पार्टनर डिस्क्लेमर (Legal, RBI & Partner Disclaimer):
+                </p>
+                <p><strong>1. स्वतंत्र GroMo पार्टनर की भूमिका:</strong> RYP-FIN-SATHI एवं देवेश कुमार देवांगन (GroMo Certified Digital Financial Advisor, रायपुर, छत्तीसगढ़) स्वयं कोई बैंक या NBFC नहीं हैं। हम <strong>GroMo</strong> प्लेटफॉर्म के एक स्वतंत्र एवं अधिकृत डिजिटल पार्टनर के रूप में विभिन्न बैंकों व वित्तीय संस्थानों के उत्पादों की जानकारी साझा करते हैं और ग्राहकों को आधिकारिक डिजिटल लिंक के माध्यम से आवेदन करने में सहायता करते हैं।</p>
+                <p><strong>2. स्वीकृति एवं बैंक/NBFC नीतियां:</strong> किसी भी क्रेडिट कार्ड, सिक्योर्ड कार्ड, सेविंग अकाउंट, पर्सनल लोन, बिजनेस लोन, क्रेडिट लाइन या फिक्स्ड डिपॉजिट की स्वीकृति (Approval), क्रेडिट लिमिट, ब्याज दरें और शुल्क पूरी तरह से संबंधित बैंक या RBI द्वारा विनियमित वित्तीय संस्थान की आंतरिक क्रेडिट नीतियों, दस्तावेज़ सत्यापन और ग्राहक के CIBIL स्कोर पर निर्भर करते हैं। किसी भी उत्पाद के अनुमोदन की पूर्व-गारंटी नहीं दी जाती है।</p>
+                <p><strong>3. ₹0 अग्रिम शुल्क नीति:</strong> RYP-FIN-SATHI, देवेश कुमार देवांगन या GroMo द्वारा परामर्श या आवेदन सहायता के लिए ग्राहकों से कोई भी अग्रिम शुल्क (Advance Fee) नहीं लिया जाता है।</p>
+                <p><strong>4. निवेश जोखिम एवं नियम:</strong> डिमैट अकाउंट और म्यूचुअल फंड/इन्वेस्टमेंट उत्पाद बाजार जोखिमों के अधीन हैं; निवेश से पहले संबंधित योजना दस्तावेज़ (SID/KIM) अवश्य पढ़ें। सभी उत्पादों के नियम व शर्तें संबंधित बैंक/संस्थान की आधिकारिक वेबसाइट के अनुसार लागू होंगे।</p>
+            </div>
+
+            <div class="mt-8 text-center text-xs text-slate-500">
+                &copy; 2026 RYP-FIN-SATHI | देवेश कुमार देवांगन (GroMo Certified Digital Financial Advisor, रायपुर, छत्तीसगढ़). सर्वाधिकार सुरक्षित।
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING CALL & WHATSAPP BUTTONS (6263460390 / 916263460390)          -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-5 right-5 flex flex-col items-end gap-3 z-50">
+        <!-- Floating Call Button -->
+        <a href="tel:+916263460390" aria-label="Call 6263460390" class="bg-indigo-700 hover:bg-indigo-600 text-white px-4 py-3 rounded-full flex items-center gap-2 shadow-xl border-2 border-white transition transform hover:scale-105">
+            <i class="fas fa-phone-alt text-base text-amber-300"></i>
+            <span class="font-bold text-xs hidden sm:inline">6263460390</span>
+        </a>
+        <!-- Floating WhatsApp Button -->
+        <a href="https://wa.me/916263460390?text=नमस्ते%20देवेश%20जी,%20मुझे%20RYP-FIN-SATHI%20के%20माध्यम%20से%20वित्तीय%20सहायता%20चाहिए।" target="_blank" rel="noopener" aria-label="Floating WhatsApp Button" class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3.5 rounded-full flex items-center gap-2 shadow-2xl border-2 border-white transition transform hover:scale-105">
+            <i class="fab fa-whatsapp text-2xl"></i>
+            <span class="font-bold text-xs sm:text-sm hidden sm:inline">WhatsApp सहायता</span>
+        </a>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: CREDIT SCORE URL, 8 CATALOGS, ELIGIBILITY & LEAD FORM     -->
+    <!-- ===================================================================== -->
+    <script>
+        const WHATSAPP_NUMBER = "916263460390";
+        // यहाँ अपना आधिकारिक क्रेडिट स्कोर चेक लिंक (GroMo / CIBIL Link) अपडेट करें
+        const CREDIT_SCORE_CHECK_URL = "https://sales.gromo.in/c/hm-N9Yj9dtUOHLN4v9gnp";
+
+        const catalogs = {
+            // =================================================================
+            // 1. क्रेडिट कार्ड (Credit Card) - 14 Cards in Exact Order
+            // =================================================================
+            cc: {
+                badge: "श्रेणी 01 • क्रेडिट कार्ड कैटलॉग (14 कार्ड्स)",
+                title: "1. क्रेडिट कार्ड (Credit Card)",
+                subtitle: "Axis Bank, Bank of Baroda, AU Bank, HDFC Bank, IndusInd Bank, Jupiter, PNB, Kotak, LIC Axis, RBL, Federal Bank और Yes Bank के 14 प्रमुख क्रेडिट कार्ड्स की विशेषताएं व पात्रता देखें।",
+                items: [
+                    {
+                        tag: "01 • लाइफस्टाइल व एंटरटेनमेंट",
+                        tagColor: "bg-purple-100 text-purple-800",
+                        bank: "Axis Bank",
+                        name: "AXIS BANK MY ZONE(LIFE TIME FREE) CREDIT CARD",
+                        description: "मूवी टिकट, फूड डिलीवरी, ऑनलाइन शॉपिंग और डाइनिंग पर आकर्षक डिस्काउंट व वाउचर्स देने वाला Axis Bank का लोकप्रिय Visa क्रेडिट कार्ड।",
+                        features: [
+                            "मूवी टिकट बुकिंग व फूड डिलीवरी पर विशेष ऑफर्स/डिस्काउंट लाभ",
+                            "ऑनलाइन शॉपिंग और पार्टनर रेस्टोरेंट डाइनिंग पर अतिरिक्त बचत",
+                            "Visa नेटवर्क की वैश्विक स्वीकार्यता और आसान डिजिटल आवेदन"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹15,000+ (या ITR ₹3 लाख+) | CIBIL: 725+ | दस्तावेज़: PAN, आधार, आय प्रमाण/बैंक स्टेटमेंट।",
+                        applyLink: "https://sales.gromo.in/oe/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • ऑनलाइन शॉपिंग व बिल",
+                        tagColor: "bg-indigo-100 text-indigo-800",
+                        bank: "Axis Bank",
+                        name: "AXIS BANK NEO (LIFE TIME FREE) CREDIT CARD",
+                        description: "ऑनलाइन शॉपिंग, फूड डिलीवरी, मोबाइल रिचार्ज और यूटिलिटी बिल भुगतान पर बचत व वाउचर लाभ देने वाला डिजिटल-फ्रेंडली क्रेडिट कार्ड।",
+                        features: [
+                            "प्रमुख ऑनलाइन शॉपिंग व फूड डिलीवरी ऐप्स पर आकर्षक छूट",
+                            "यूटिलिटी बिल भुगतान और रिचार्ज पर विशेष बचत लाभ",
+                            "सरल पात्रता और 100% डिजिटल ऑनबोर्डिंग प्रक्रिया"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹15,000+ | CIBIL: 720+ | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक स्टेटमेंट।",
+                        applyLink: "https://sales.gromo.in/ack/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • बैंकिंग व रिवॉर्ड्स",
+                        tagColor: "bg-orange-100 text-orange-800",
+                        bank: "Bank of Baroda",
+                        name: "BANK OF BARODA(LIFE TIME FREE)CREDIT CARD",
+                        description: "देश के प्रमुख सार्वजनिक क्षेत्र के बैंक (Bank of Baroda) का भरोसेमंद क्रेडिट कार्ड — शॉपिंग, डाइनिंग और रिवॉर्ड पॉइंट्स के साथ।",
+                        features: [
+                            "नियमित खर्चों पर रिवॉर्ड पॉइंट्स और आसान EMI रूपांतरण विकल्प",
+                            "फ्यूल सरचार्ज छूट व चुनिंदा मर्चेंट्स पर विशेष बैंक ऑफर्स",
+                            "बैंक की क्रेडिट नीति के अनुसार पारदर्शी शुल्क व सुरक्षित कार्ड"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ (या ITR) | CIBIL: 725+ | दस्तावेज़: PAN, आधार, सैलरी स्लिप / ITR।",
+                        applyLink: "https://sales.gromo.in/co/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "04 • बिल पेमेंट व रिवॉर्ड्स",
+                        tagColor: "bg-amber-100 text-amber-800",
+                        bank: "AU Small Finance Bank",
+                        name: "CheQ AU(LIFE TIME FREE)CREDIT CARD",
+                        description: "AU Small Finance Bank और CheQ के सहयोग से डिज़ाइन किया गया आधुनिक क्रेडिट कार्ड — बिल भुगतान और दैनिक खर्चों पर स्मार्ट रिवॉर्ड्स के साथ।",
+                        features: [
+                            "ऑनलाइन/ऑफलाइन खरीदारी और बिल भुगतानों पर रिवॉर्ड बेनिफिट्स",
+                            "पेपरलेस डिजिटल केवाईसी और मोबाइल ऐप से पूर्ण नियंत्रण",
+                            "UPI व कार्ड पेमेंट दोनों के लिए सुविधाजनक उपयोग"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/ca/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "05 • कस्टमाइज़ेबल डिजिटल कार्ड",
+                        tagColor: "bg-blue-100 text-blue-800",
+                        bank: "HDFC Bank",
+                        name: "HDFC BANK PIXEL PLAY(LIFE TIME FREE)CREDIT CARD",
+                        description: "HDFC Bank का पूरी तरह डिजिटल 'बर्न-टू-डिजिटल' क्रेडिट कार्ड, जिसमें आप अपनी पसंद के मर्चेंट्स और कैशबैक कैटेगरी खुद चुन सकते हैं।",
+                        features: [
+                            "मनपसंद ई-कॉमर्स, डाइनिंग व एंटरटेनमेंट मर्चेंट्स पर कैशबैक चुनाव",
+                            "PayZapp ऐप के माध्यम से इंस्टेंट डिजिटल कार्ड व रिवॉर्ड प्रबंधन",
+                            "आसान EMI विकल्प और संपर्क रहित (Tap & Pay) सुविधा"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹25,000+ (नौकरी) या ITR ₹6 लाख+ | CIBIL: 730+ | दस्तावेज़: PAN, आधार, आय प्रमाण।",
+                        applyLink: "https://sales.gromo.in/hpx/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "06 • प्रीमियम रिवॉर्ड्स व ट्रैवल",
+                        tagColor: "bg-emerald-100 text-emerald-800",
+                        bank: "IndusInd Bank",
+                        name: "INDUSIND BANK TIGER(LIFE TIME FREE)CREDIT CARD",
+                        description: "IndusInd Bank का आकर्षक रिवॉर्ड्स और लाइफस्टाइल सुविधाओं से युक्त क्रेडिट कार्ड — शॉपिंग, ट्रैवल और माइलस्टोन लाभों के साथ।",
+                        features: [
+                            "त्वरित रिवॉर्ड पॉइंट्स अर्जित करने और रिडीम करने की सुविधा",
+                            "चुनिंदा लाउंज/ट्रैवल व लाइफस्टाइल बेनिफिट्स (बैंक शर्तों के अधीन)",
+                            "100% डिजिटल आवेदन और त्वरित पात्रता जांच"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹25,000+ | CIBIL: 730+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/it/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "07 • RuPay UPI क्रेडिट कार्ड",
+                        tagColor: "bg-teal-100 text-teal-800",
+                        bank: "IndusInd Bank (RuPay)",
+                        name: "INDUSIND PLATINUM(LIFE TIME FREE)RUPAY CREDIT CARD",
+                        description: "RuPay नेटवर्क पर आधारित यह कार्ड UPI ऐप्स से लिंक होकर मर्चेंट QR भुगतानों पर रिवॉर्ड पॉइंट्स और सुविधा प्रदान करता है।",
+                        features: [
+                            "UPI ऐप्स से लिंक करके सीधे मर्चेंट QR कोड पर भुगतान की सुविधा",
+                            "UPI व कार्ड लेनदेन पर रिवॉर्ड पॉइंट्स और फ्यूल सरचार्ज छूट",
+                            "सरल पात्रता और त्वरित डिजिटल अप्रूवल प्रक्रिया"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, मोबाइल लिंक।",
+                        applyLink: "https://sales.gromo.in/di/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "08 • RuPay कैशबैक व UPI",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "Jupiter (RuPay)",
+                        name: "JUPITER(LIFE TIME FREE)RUPAY CREDIT CARD",
+                        description: "Jupiter ऐप के साथ आने वाला आधुनिक RuPay क्रेडिट कार्ड जो रोज़मर्रा के UPI स्कैन-एंड-पे और ऑनलाइन शॉपिंग पर स्मार्ट रिवॉर्ड्स देता है।",
+                        features: [
+                            "UPI QR भुगतान और ऑनलाइन शॉपिंग पर त्वरित रिवॉर्ड/कैशबैक लाभ",
+                            "Jupiter ऐप पर रीयल-टाइम खर्च ट्रैकिंग और इंस्टेंट कार्ड कंट्रोल",
+                            "100% पेपरलेस डिजिटल ऑनबोर्डिंग"
+                        ],
+                        eligibility: "आयु: 21-58 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, डिजिटल KYC।",
+                        applyLink: "https://sales.gromo.in/zf/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "09 • स्कैन एंड पे RuPay कार्ड",
+                        tagColor: "bg-cyan-100 text-cyan-800",
+                        bank: "Punjab National Bank (Kiwi)",
+                        name: "KIWI PNB(LIFE TIME FREE)RUPAY CREDIT CARD",
+                        description: "Punjab National Bank और Kiwi के सहयोग से जारी RuPay क्रेडिट कार्ड — दैनिक 'Scan & Pay' UPI लेनदेन पर कैशबैक और रिवॉर्ड्स के लिए।",
+                        features: [
+                            "UPI मर्चेंट स्कैन-एंड-पे भुगतानों पर आकर्षक कैशबैक/रिवॉर्ड सिस्टम",
+                            "वर्चुअल RuPay कार्ड का तुरंत एक्टिवेशन और आसान बिल भुगतान",
+                            "PNB के भरोसे के साथ आधुनिक डिजिटल अनुभव"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक)।",
+                        applyLink: "https://sales.gromo.in/kw/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "10 • माइलस्टोन व रिवॉर्ड पॉइंट्स",
+                        tagColor: "bg-sky-100 text-sky-800",
+                        bank: "Kotak Mahindra Bank",
+                        name: "KOTAK LEAGUE PLATINUM (LIFE TIME FREE)CREDIT CARD",
+                        description: "नियमित खरीदारी पर रिवॉर्ड पॉइंट्स और वार्षिक माइलस्टोन बेनिफिट्स देने वाला कोटक महिंद्रा बैंक का प्लेटिनम क्रेडिट कार्ड।",
+                        features: [
+                            "चुनिंदा श्रेणियों के खर्च पर रिवॉर्ड पॉइंट्स अर्जित करने का लाभ",
+                            "माइलस्टोन खर्च पूरा करने पर अतिरिक्त रिवॉर्ड/वाउचर विकल्प",
+                            "फ्यूल सरचार्ज छूट और आसान EMI सुविधा"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹25,000+ | CIBIL: 730+ | दस्तावेज़: PAN, आधार, आय/बैंक विवरण।",
+                        applyLink: "https://sales.gromo.in/kd/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "11 • बीमा प्रीमियम व रिवॉर्ड्स",
+                        tagColor: "bg-indigo-100 text-indigo-800",
+                        bank: "LIC & Axis Bank",
+                        name: "LIC AXIS BANK(LIFE TIME FREE)CREDIT CARD",
+                        description: "LIC बीमा प्रीमियम भुगतान और दैनिक खर्चों पर अतिरिक्त रिवॉर्ड पॉइंट्स व बचत लाभ प्रदान करने वाला को-ब्रांडेड क्रेडिट कार्ड।",
+                        features: [
+                            "LIC पॉलिसी प्रीमियम भुगतान पर विशेष रिवॉर्ड पॉइंट्स लाभ",
+                            "शॉपिंग, यूटिलिटी व अन्य खर्चों पर नियमित रिवॉर्ड्स",
+                            "फ्यूल सरचार्ज छूट और आसान डिजिटल आवेदन सुविधा"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹15,000+ | CIBIL: 720+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, आय प्रमाण।",
+                        applyLink: "https://sales.gromo.in/li/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "12 • ग्रॉसरी व शॉपिंग बचत",
+                        tagColor: "bg-purple-100 text-purple-800",
+                        bank: "RBL Bank",
+                        name: "RBL SHOPRITE(LIFE TIME FREE)CREDIT CARD",
+                        description: "सुपरमार्केट, ग्रॉसरी शॉपिंग, फ्यूल और मूवी टिकट पर बचत व रिवॉर्ड पॉइंट्स देने वाला वैल्यू-फॉर-मनी क्रेडिट कार्ड।",
+                        features: [
+                            "ग्रॉसरी व दैनिक घरेलू खरीदारी पर त्वरित रिवॉर्ड पॉइंट्स",
+                            "मूवी टिकट और चुनिंदा मर्चेंट ऑफर्स पर अतिरिक्त बचत",
+                            "सरल पात्रता और त्वरित डिजिटल प्रोसेसिंग"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/rt/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "13 • ट्रैवल व ज़ीरो फॉरेक्स मार्कअप",
+                        tagColor: "bg-orange-100 text-orange-800",
+                        bank: "Federal Bank (Scapia)",
+                        name: "SCAPIA FEDERAL BANK (LIFE TIME FREE) CREDIT CARD",
+                        description: "यात्रा प्रेमियों के लिए Federal Bank और Scapia का को-ब्रांडेड क्रेडिट कार्ड — ज़ीरो फॉरेक्स मार्कअप और ट्रैवल रिवॉर्ड्स के साथ।",
+                        features: [
+                            "अंतरराष्ट्रीय लेनदेन पर ज़ीरो फॉरेक्स मार्कअप शुल्क (बैंक नियमों के अनुसार)",
+                            "फ्लाइट, होटल और ट्रैवल बुकिंग पर रिडीम होने वाले Scapia Coins",
+                            "घरेलू एयरपोर्ट लाउंज एक्सेस व 100% डिजिटल ऐप अनुभव"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹25,000+ | CIBIL: 730+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/scp/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "14 • डुअल कार्ड (RuPay + Visa/Master)",
+                        tagColor: "bg-emerald-100 text-emerald-800",
+                        bank: "Yes Bank (Novio)",
+                        name: "YES BANK(LIFE TIME FREE)NOVIO DUAL CREDIT CARD",
+                        description: "Yes Bank और Novio का डुअल क्रेडिट कार्ड समाधान — एक ही क्रेडिट लिमिट के साथ UPI और सामान्य कार्ड दोनों का लाभ।",
+                        features: [
+                            "UPI स्कैन-एंड-पे के लिए RuPay वर्चुअल कार्ड और फिजिकल कार्ड का संयोजन",
+                            "ऑनलाइन शॉपिंग, डाइनिंग और दैनिक खर्चों पर रिवॉर्ड पॉइंट्स",
+                            "तेज़ डिजिटल केवाईसी और पारदर्शी शुल्क संरचना"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 725+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, डिजिटल KYC।",
+                        applyLink: "https://sales.gromo.in/yn/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 2. सिक्योर्ड कार्ड (Secured Card) - 4 Updated Products in Exact Order
+            // =================================================================
+            secured: {
+                badge: "श्रेणी 02 • सिक्योर्ड क्रेडिट कार्ड कैटलॉग (4 कार्ड्स)",
+                title: "2. सिक्योर्ड कार्ड (Secured Card)",
+                subtitle: "फिक्स्ड डिपॉजिट (FD) के विरुद्ध जारी होने वाले सिक्योर्ड क्रेडिट कार्ड्स — बिना आय प्रमाण या कम CIBIL स्कोर के भी आसान स्वीकृति व क्रेडिट हिस्ट्री निर्माण।",
+                items: [
+                    {
+                        tag: "01 • FD-आधारित RuPay कार्ड",
+                        tagColor: "bg-amber-100 text-amber-800",
+                        bank: "SBM Bank India (Novio)",
+                        name: "SBM NOVIO CREDIT CARD",
+                        description: "SBM Bank India और Novio के सहयोग से मिलने वाला FD-आधारित सिक्योर्ड क्रेडिट कार्ड — बिना आय प्रमाण के तुरंत स्वीकृति और UPI पेमेंट की सुविधा।",
+                        features: [
+                            "फिक्स्ड डिपॉजिट (FD) के विरुद्ध सुरक्षित क्रेडिट लिमिट और FD पर नियमित ब्याज",
+                            "कम या नए CIBIL स्कोर वालों के लिए क्रेडिट स्कोर बनाने का बेहतरीन विकल्प",
+                            "100% पेपरलेस डिजिटल KYC और UPI स्कैन-एंड-पे समर्थन"
+                        ],
+                        eligibility: "आयु: 18-70 वर्ष | आय प्रमाण: अनिवार्य नहीं (न्यूनतम FD आधारित) | CIBIL: नया/कम स्कोर मान्य | दस्तावेज़: PAN कार्ड, आधार कार्ड, बचत खाता।",
+                        applyLink: "https://sales.gromo.in/om/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • FD-आधारित कैशबैक कार्ड",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "IDFC FIRST Bank",
+                        name: "IDFC HELLO CASHBACK CREDIT CARD",
+                        description: "IDFC FIRST Bank का FD-आधारित सिक्योर्ड क्रेडिट कार्ड जो ऑनलाइन और UPI खर्चों पर आकर्षक कैशबैक तथा सुरक्षित लिमिट प्रदान करता है।",
+                        features: [
+                            "फिक्स्ड डिपॉजिट (FD) राशि पर उच्च प्रतिशत क्रेडिट लिमिट और आकर्षक FD ब्याज",
+                            "ऑनलाइन शॉपिंग और डिजिटल भुगतानों पर कैशबैक लाभ",
+                            "कोई आय प्रमाण पत्र या पुराना CIBIL इतिहास अनिवार्य नहीं"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय प्रमाण: अनिवार्य नहीं (FD बुकिंग आधारित) | CIBIL: नया/कम स्कोर मान्य | दस्तावेज़: PAN कार्ड, आधार कार्ड, वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/ho/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • सिक्योर्ड लाइफस्टाइल Visa कार्ड",
+                        tagColor: "bg-purple-100 text-purple-800",
+                        bank: "Axis Bank (Secured FD Option)",
+                        name: "AXIS BANK MY ZONE VISA CREDIT CARD",
+                        description: "फिक्स्ड डिपॉजिट (FD) के विरुद्ध उपलब्ध Axis Bank का लोकप्रिय My Zone Visa क्रेडिट कार्ड — मूवी, फूड डिलीवरी और शॉपिंग ऑफर्स के साथ।",
+                        features: [
+                            "FD सुरक्षा के साथ Axis Bank के प्रीमियम लाइफस्टाइल व डाइनिंग ऑफर्स का लाभ",
+                            "समय पर बिल भुगतान कर अपना CIBIL स्कोर तेज़ी से बेहतर बनाएं",
+                            "Visa नेटवर्क की वैश्विक स्वीकार्यता और आसान डिजिटल आवेदन"
+                        ],
+                        eligibility: "आयु: 18-70 वर्ष | पात्रता: Axis Bank FD (न्यूनतम ₹15,000+) के विरुद्ध | CIBIL: नया/कम स्कोर मान्य | दस्तावेज़: PAN, आधार कार्ड।",
+                        applyLink: "https://sales.gromo.in/ol/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "04 • सिक्योर्ड फ्यूल व रिवॉर्ड्स कार्ड",
+                        tagColor: "bg-orange-100 text-orange-800",
+                        bank: "Axis Bank (Secured FD Option)",
+                        name: "AXIS BANK INDIAN OIL VISA CREDIT CARD",
+                        description: "IndianOil पेट्रोल पंपों पर ईंधन (Fuel) खर्च पर रिवॉर्ड पॉइंट्स और सरचार्ज छूट देने वाला Axis Bank का FD-आधारित सिक्योर्ड क्रेडिट कार्ड।",
+                        features: [
+                            "IndianOil आउटलेट्स पर ईंधन भरवाने पर त्वरित रिवॉर्ड पॉइंट्स व सरचार्ज छूट",
+                            "फिक्स्ड डिपॉजिट के विरुद्ध आसान स्वीकृति — आय प्रमाण की आवश्यकता नहीं",
+                            "ऑनलाइन शॉपिंग और दैनिक खर्चों पर भी रिवॉर्ड पॉइंट्स का लाभ"
+                        ],
+                        eligibility: "आयु: 18-70 वर्ष | पात्रता: Axis Bank FD (न्यूनतम ₹15,000+) के विरुद्ध | CIBIL: नया/कम स्कोर मान्य | दस्तावेज़: PAN, आधार कार्ड।",
+                        applyLink: "https://sales.gromo.in/ol/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 3. सेविंग बैंक अकाउंट (Saving Bank A/C) - 3 Updated Products in Exact Order
+            // =================================================================
+            sa: {
+                badge: "श्रेणी 03 • सेविंग बैंक अकाउंट कैटलॉग (3 खाते)",
+                title: "3. सेविंग बैंक अकाउंट (Saving Bank A/C)",
+                subtitle: "वीडियो KYC के माध्यम से घर बैठे मिनटों में अपना डिजिटल बचत खाता खोलें और UPI, डेबिट कार्ड व मोबाइल बैंकिंग का लाभ लें।",
+                items: [
+                    {
+                        tag: "01 • फुल-सर्विस प्राइवेट बैंक",
+                        tagColor: "bg-red-100 text-red-800",
+                        bank: "Kotak Mahindra Bank",
+                        name: "KOTAK CLASSIC ACCOUNT",
+                        description: "कोटक महिंद्रा बैंक का विश्वसनीय बचत खाता — वीडियो KYC के जरिए तेज़ खाता खोलने, वर्चुअल/फिजिकल डेबिट कार्ड और आधुनिक मोबाइल बैंकिंग के साथ।",
+                        features: [
+                            "घर बैठे ऑनलाइन वीडियो KYC द्वारा तुरंत खाता संख्या व UPI एक्टिवेशन",
+                            "Kotak Mobile Banking ऐप से NEFT, RTGS, IMPS और बिल पेमेंट की सुविधा",
+                            "बैंक के नियमों के अनुसार बैलेंस व डेबिट कार्ड लाभ लागू"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष (भारतीय निवासी) | आय: कोई सीमा नहीं | CIBIL: आवश्यक नहीं | दस्तावेज़: मूल PAN कार्ड, आधार कार्ड (OTP लिंक), वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/tk/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • डिजिटल पेमेंट्स बैंक",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "Airtel Payments Bank",
+                        name: "AIRTEL PAYMENTS BANK",
+                        description: "Airtel Thanks ऐप के साथ आने वाला सुरक्षित डिजिटल बचत खाता — रिवॉर्ड्स123 लाभ, त्वरित UPI भुगतान और वर्चुअल डेबिट कार्ड के साथ।",
+                        features: [
+                            "मिंटों में पेपरलेस डिजिटल ऑनबोर्डिंग और तुरंत UPI व ऑनलाइन शॉपिंग सुविधा",
+                            "रिचार्ज, बिल पेमेंट व ऑनलाइन लेनदेन पर आकर्षक कैशबैक ऑफर्स",
+                            "न्यूनतम बैलेंस की कोई जटिल शर्त नहीं"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय: कोई सीमा नहीं | CIBIL: आवश्यक नहीं | दस्तावेज़: आधार कार्ड (मोबाइल लिंक) और PAN कार्ड।",
+                        applyLink: "https://sales.gromo.in/zd/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • स्मार्ट डिजिटल बैंकिंग",
+                        tagColor: "bg-blue-100 text-blue-800",
+                        bank: "Jio Payments Bank",
+                        name: "JIO PAYMENTS BANK",
+                        description: "JioFinance ऐप पर उपलब्ध सरल व सुरक्षित डिजिटल बचत खाता — ज़ीरो बैलेंस सुविधा और तेज़ UPI लेनदेन के लिए उपयुक्त।",
+                        features: [
+                            "100% डिजिटल वीडियो KYC से कुछ ही मिनटों में बचत खाता खोलें",
+                            "वर्चुअल डेबिट कार्ड, बायोमेट्रिक सुरक्षा और सहज UPI अनुभव",
+                            "छात्रों, गृहिणियों व दैनिक डिजिटल लेनदेन के लिए बेहद सुविधाजनक"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय: कोई सीमा नहीं | CIBIL: आवश्यक नहीं | दस्तावेज़: मूल PAN कार्ड, आधार कार्ड (OTP लिंक), वीडियो KYC।",
+                        applyLink: "https://sales.gromo.in/pj/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 4. डिमैट अकाउंट (Demat A/C)
+            // =================================================================
+            demat: {
+                badge: "श्रेणी 04 • डिमैट अकाउंट कैटलॉग (3 प्रमुख ब्रोकर्स)",
+                title: "4. डिमैट अकाउंट (Demat A/C)",
+                subtitle: "शेयर बाजार, IPO, स्टॉक्स, ETF और म्यूचुअल फंड में निवेश व ट्रेडिंग के लिए SEBI पंजीकृत भरोसेमंद डिमैट व ट्रेडिंग खाते।",
+                items: [
+                    {
+                        tag: "01 • पॉपुलर फुल-सर्विस ब्रोकर",
+                        tagColor: "bg-purple-100 text-purple-800",
+                        bank: "Angel One (SEBI Registered)",
+                        name: "ANGEL ONE DEMAT & TRADING ACCOUNT",
+                        description: "इक्विटी डिलीवरी, IPO आवेदन, म्यूचुअल फंड और इंट्राडे ट्रेडिंग के लिए स्मार्ट रिसर्च टूल्स वाला लोकप्रिय डिमैट अकाउंट।",
+                        features: [
+                            "100% पेपरलेस ऑनलाइन KYC और तेज़ खाता एक्टिवेशन",
+                            "एक ही ऐप में स्टॉक्स, IPO, ETF और डायरेक्ट म्यूचुअल फंड निवेश",
+                            "ब्रोकर के प्लान के अनुसार ब्रोकरेज व AMC शुल्क लागू"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय: इक्विटी/IPO हेतु अनिवार्य नहीं (F&O हेतु आय प्रमाण) | दस्तावेज़: PAN, आधार, बैंक खाता व हस्ताक्षर।",
+                        applyLink: "https://sales.gromo.in/ao/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • फास्ट ट्रेडिंग प्लेटफॉर्म",
+                        tagColor: "bg-indigo-100 text-indigo-800",
+                        bank: "Upstox (SEBI Registered)",
+                        name: "UPSTOX DEMAT & TRADING ACCOUNT",
+                        description: "नए और अनुभवी निवेशकों के लिए आधुनिक चार्टिंग, वन-क्लिक IPO और सहज इंटरफेस वाला भरोसेमंद डिमैट खाता।",
+                        features: [
+                            "आसान डिजिटल KYC और तुरंत ट्रेडिंग/निवेश शुरू करने की सुविधा",
+                            "रियल-टाइम मार्केट डेटा व सुरक्षित CDSL डिमैट होल्डिंग",
+                            "बाजार जोखिमों के अधीन; ब्रोकर नियम व शर्तें लागू"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय: इक्विटी/IPO हेतु अनिवार्य नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/pm/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • आधुनिक निवेशक ऐप",
+                        tagColor: "bg-teal-100 text-teal-800",
+                        bank: "Paytm Money (SEBI Registered)",
+                        name: "PAYTM MONEY DEMAT ACCOUNT",
+                        description: "तेज़ ऑर्डर एग्जीक्यूशन, SIP स्टॉक्स और पारदर्शी प्राइसिंग के साथ दीर्घकालिक निवेशकों व ट्रेडर्स के लिए डिमैट अकाउंट।",
+                        features: [
+                            "पेपरलेस KYC और पारदर्शी ब्रोकरेज संरचना",
+                            "डायरेक्ट म्यूचुअल फंड, ETF व इक्विटी पोर्टफोलियो ट्रैकिंग",
+                            "SEBI नियमों के अनुसार सुरक्षित डिमैट खाता"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | आय: अनिवार्य नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड, सक्रिय बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/zd/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 5. पर्सनल लोन (Personal Loan) - 7 Updated Products in Exact Order
+            // =================================================================
+            ploan: {
+                badge: "श्रेणी 05 • पर्सनल लोन कैटलॉग (7 विकल्प)",
+                title: "5. पर्सनल लोन (Personal Loan)",
+                subtitle: "Poonawalla Fincorp, Moneyview, Hero FinCorp, KreditBee, Kissht, BharatPe और IDFC FIRST Bank के त्वरित डिजिटल पर्सनल लोन विकल्प।",
+                items: [
+                    {
+                        tag: "01 • प्रीमियम NBFC पर्सनल लोन",
+                        tagColor: "bg-blue-100 text-blue-800",
+                        bank: "Poonawalla Fincorp",
+                        name: "POONAWALLA FINCORP PERSONAL LOAN",
+                        description: "नौकरीपेशा व प्रोफेशनल्स के लिए 100% डिजिटल प्रक्रिया, प्रतिस्पर्धी ब्याज दर और बिना किसी छिपे शुल्क के पर्सनल लोन।",
+                        features: [
+                            "तेज़ डिजिटल अप्रूवल और सीधे बैंक खाते में राशि ट्रांसफर",
+                            "लचीली EMI अवधि और पारदर्शी ऋण शर्तें",
+                            "कोई कोलेटरल (गिरवी) की आवश्यकता नहीं"
+                        ],
+                        eligibility: "आयु: 22-58 वर्ष | मासिक आय: ₹25,000+ | CIBIL: 725+ अनुशंसित | दस्तावेज़: PAN, आधार, 3 माह सैलरी स्लिप व बैंक स्टेटमेंट।",
+                        applyLink: "https://loan.gromo.in/pl/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • फ्लेक्सी डिजिटल लोन",
+                        tagColor: "bg-emerald-100 text-emerald-800",
+                        bank: "Moneyview",
+                        name: "MONEYVIEW PERSONAL LOAN",
+                        description: "वेतनभोगी व स्व-रोजगार व्यक्तियों के लिए 2 मिनट में पात्रता जांच और आसान मासिक किस्तों (EMI) वाला डिजिटल पर्सनल लोन।",
+                        features: [
+                            "न्यूनतम दस्तावेज़ और पूरी तरह पेपरलेस ऐप-आधारित प्रक्रिया",
+                            "₹5,000 से ₹10 लाख तक की ऋण सीमा (पात्रतानुसार)",
+                            "लचीली पुनर्भुगतान अवधि (3 से 60 माह तक)"
+                        ],
+                        eligibility: "आयु: 21-57 वर्ष | मासिक आय: ₹13,500+ (बैंक खाते में) | CIBIL: 680+ | दस्तावेज़: PAN, आधार, बैंक स्टेटमेंट।",
+                        applyLink: "https://loan.gromo.in/mv/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • इंस्टेंट NBFC लोन",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "Hero FinCorp",
+                        name: "HERO INSTANT PERSONAL LOAN",
+                        description: "Hero FinCorp का भरोसेमंद इंस्टेंट पर्सनल लोन — मेडिकल, शादी, यात्रा या घरेलू खर्चों के लिए त्वरित वित्तीय सहायता।",
+                        features: [
+                            "त्वरित ऑनलाइन सत्यापन और सीधे बैंक खाते में डिस्बर्सल",
+                            "आसान EMI विकल्प और पारदर्शी प्रोसेसिंग नियम",
+                            "Hero समूह की विश्वसनीयता के साथ डिजिटल अनुभव"
+                        ],
+                        eligibility: "आयु: 21-58 वर्ष | मासिक आय: ₹15,000+ | CIBIL: 700+ | दस्तावेज़: PAN कार्ड, आधार कार्ड, 3-6 माह बैंक स्टेटमेंट।",
+                        applyLink: "https://loan.gromo.in/hf/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "04 • यंग प्रोफेशनल्स व सैलरीड लोन",
+                        tagColor: "bg-amber-100 text-amber-800",
+                        bank: "KreditBee",
+                        name: "KREDITBEE",
+                        description: "युवा पेशेवरों और वेतनभोगियों के लिए त्वरित ऑनलाइन पर्सनल लोन प्लेटफॉर्म — मिनटों में केवाईसी और सीधे खाते में फंड।",
+                        features: [
+                            "100% ऑनलाइन KYC और तेज़ अप्रूवल प्रक्रिया",
+                            "फ्लेक्सी पर्सनल लोन और वेतनभोगी पर्सनल लोन विकल्प",
+                            "स्पष्ट EMI शेड्यूल और मोबाइल ऐप से पूर्ण प्रबंधन"
+                        ],
+                        eligibility: "आयु: 21-55 वर्ष | मासिक आय: ₹15,000+ | CIBIL: 680+ (या नया क्रेडिट) | दस्तावेज़: PAN, आधार, सेल्फी व बैंक विवरण।",
+                        applyLink: "https://loan.gromo.in/kb/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "05 • क्विक डिजिटल क्रेडिट लोन",
+                        tagColor: "bg-purple-100 text-purple-800",
+                        bank: "Kissht",
+                        name: "KISSHT",
+                        description: "आपातकालीन व्यक्तिगत जरूरतों के लिए तेज़ डिजिटल आवेदन और सरल दस्तावेज़ीकरण वाला इंस्टेंट पर्सनल लोन विकल्प।",
+                        features: [
+                            "न्यूनतम पेपरवर्क और त्वरित डिजिटल सत्यापन",
+                            "छोटी व मध्यम अवधि की आसान किस्तें",
+                            "RBI पंजीकृत NBFC पार्टनर्स के माध्यम से ऋण वितरण"
+                        ],
+                        eligibility: "आयु: 21-55 वर्ष | नियमित आय स्रोत | CIBIL: 680+ | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक खाता।",
+                        applyLink: "https://loan.gromo.in/kh/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "06 • मर्चेंट व इंडिविजुअल लोन",
+                        tagColor: "bg-teal-100 text-teal-800",
+                        bank: "BharatPe",
+                        name: "BHARATPE",
+                        description: "BharatPe के माध्यम से RBI पंजीकृत NBFC पार्टनर्स द्वारा उपलब्ध त्वरित पर्सनल और मर्चेंट लोन समाधान।",
+                        features: [
+                            "डिजिटल आवेदन और तेज़ अप्रूवल सुविधा",
+                            "आसान दैनिक या मासिक पुनर्भुगतान विकल्प (प्लान अनुसार)",
+                            "पारदर्शी शुल्क व ब्याज दरें"
+                        ],
+                        eligibility: "आयु: 21-58 वर्ष | नियमित आय / मर्चेंट लेनदेन | CIBIL: 680+ | दस्तावेज़: PAN, आधार, बैंक खाता विवरण।",
+                        applyLink: "https://loan.gromo.in/bb/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "07 • प्रमुख प्राइवेट बैंक लोन",
+                        tagColor: "bg-indigo-100 text-indigo-800",
+                        bank: "IDFC FIRST Bank",
+                        name: "IDFC FIRST BANK PERSONAL LOAN",
+                        description: "IDFC FIRST Bank का आकर्षक ब्याज दरों और लंबी पुनर्भुगतान अवधि वाला भरोसेमंद डिजिटल पर्सनल लोन।",
+                        features: [
+                            "100% डिजिटल प्रक्रिया और आकर्षक ब्याज दरें (पात्रतानुसार)",
+                            "60 माह तक की सुविधाजनक EMI अवधि",
+                            "पारदर्शी बैंक नीतियां और त्वरित डिस्बर्सल"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | मासिक आय: ₹20,000+ | CIBIL: 730+ अनुशंसित | दस्तावेज़: PAN, आधार, सैलरी स्लिप / बैंक स्टेटमेंट।",
+                        applyLink: "https://loan.gromo.in/lo/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 6. बिजनेस लोन (Business Loan) - Updated Product
+            // =================================================================
+            bloan: {
+                badge: "श्रेणी 06 • बिजनेस लोन कैटलॉग",
+                title: "6. बिजनेस लोन (Business Loan)",
+                subtitle: "व्यापार वृद्धि, इन्वेंट्री और कार्यशील पूंजी (Working Capital) के लिए भरोसेमंद MSME बिजनेस लोन समाधान।",
+                items: [
+                    {
+                        tag: "01 • MSME बिजनेस लोन",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "ClickPe (Powered by Muthoot Finance)",
+                        name: "CLICKPE BUSINESS LOAN (Powered by Muthoot Finance)",
+                        description: "Muthoot Finance द्वारा संचालित ClickPe Business Loan — दुकानदारों, व्यापारियों और MSME उद्यमियों को व्यापार विस्तार व कार्यशील पूंजी के लिए त्वरित व्यावसायिक ऋण।",
+                        features: [
+                            "Muthoot Finance के भरोसे के साथ 100% डिजिटल आवेदन प्रक्रिया",
+                            "व्यापार विस्तार, स्टॉक खरीद और कार्यशील पूंजी के लिए उपयुक्त",
+                            "आसान EMI विकल्प और पारदर्शी ऋण शर्तें (पात्रतानुसार)"
+                        ],
+                        eligibility: "आयु: 22-65 वर्ष | व्यापार अनुभव: न्यूनतम 1-2 वर्ष | CIBIL: 700+ अनुशंसित | दस्तावेज़: PAN, आधार, GST / उद्यम रजिस्ट्रेशन, 6-12 माह बैंक स्टेटमेंट।",
+                        applyLink: "https://loan.gromo.in/cx/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 7. क्रेडिट लाइन (Credit Line) - 3 Updated Products in Exact Order
+            // =================================================================
+            cline: {
+                badge: "श्रेणी 07 • क्रेडिट लाइन कैटलॉग (3 विकल्प)",
+                title: "7. क्रेडिट लाइन (Credit Line)",
+                subtitle: "इंस्टेंट डिजिटल शॉपिंग लिमिट, स्मार्ट EMI और UPI पर क्रेडिट लाइन सुविधा — अपनी जरूरतों को आसान किस्तों में पूरा करें।",
+                items: [
+                    {
+                        tag: "01 • नो-कॉस्ट EMI शॉपिंग कार्ड",
+                        tagColor: "bg-blue-100 text-blue-800",
+                        bank: "Bajaj Finserv",
+                        name: "BAJAJ FINSERV INSTA EMI CARD",
+                        description: "1.5 लाख+ पार्टनर स्टोर्स और प्रमुख ई-कॉमर्स वेबसाइटों पर इलेक्ट्रॉनिक्स, फर्नीचर व घरेलू सामान को आसान और नो-कॉस्ट EMI पर खरीदने की डिजिटल कार्ड सुविधा।",
+                        features: [
+                            "प्री-अप्रूव्ड डिजिटल EMI लिमिट और 100% ऑनलाइन एक्टिवेशन",
+                            "ऑनलाइन व ऑफलाइन पार्टनर स्टोर्स पर नो-कॉस्ट EMI विकल्प",
+                            "3 से 24 माह तक की सुविधाजनक पुनर्भुगतान अवधि"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | नियमित आय स्रोत | CIBIL: 720+ | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक खाता व e-Mandate।",
+                        applyLink: "https://loan.gromo.in/bf/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • बैंक स्मार्ट EMI सुविधा",
+                        tagColor: "bg-indigo-100 text-indigo-800",
+                        bank: "HDFC Bank",
+                        name: "HDFC SMART EMI",
+                        description: "HDFC Bank की स्मार्ट EMI सुविधा जिससे आप बड़ी खरीदारी या बिल को आसान मासिक किस्तों (SmartEMI) में परिवर्तित कर सकते हैं।",
+                        features: [
+                            "ऑनलाइन व इन-स्टोर खरीदारी पर त्वरित EMI रूपांतरण सुविधा",
+                            "पारदर्शी ब्याज दर और सुविधाजनक किस्त अवधि विकल्प",
+                            "HDFC Bank की सुरक्षित डिजिटल बैंकिंग प्रणाली"
+                        ],
+                        eligibility: "आयु: 21-60 वर्ष | पात्रता: HDFC Bank के पात्र ग्राहक / नियमित आय | दस्तावेज़: PAN, आधार व बैंक सत्यापन।",
+                        applyLink: "https://loan.gromo.in/he/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • UPI पर क्रेडिट लाइन",
+                        tagColor: "bg-teal-100 text-teal-800",
+                        bank: "BharatPe",
+                        name: "BHARATPE CREDIT LINE ON UPI",
+                        description: "सीधे UPI स्कैन-एंड-पे भुगतानों के लिए उपलब्ध डिजिटल क्रेडिट लाइन — जरूरत पड़ने पर तुरंत भुगतान करें और बाद में आसान किस्तों में चुकाएं।",
+                        features: [
+                            "UPI के माध्यम से मर्चेंट QR कोड पर त्वरित क्रेडिट भुगतान",
+                            "उपयोग की गई राशि पर स्पष्ट शर्तों के साथ पुनर्भुगतान विकल्प",
+                            "तेज़ डिजिटल KYC और ऐप से रीयल-टाइम लिमिट ट्रैकिंग"
+                        ],
+                        eligibility: "आयु: 21-58 वर्ष | नियमित आय / सक्रिय बैंक लेनदेन | CIBIL: 700+ | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक), बैंक खाता।",
+                        applyLink: "https://loan.gromo.in/bo/UFJLjiWZRq"
+                    }
+                ]
+            },
+
+            // =================================================================
+            // 8. इन्वेस्टमेंट (Investment) - 6 Updated Products in Exact Order
+            // =================================================================
+            invest: {
+                badge: "श्रेणी 08 • इन्वेस्टमेंट कैटलॉग (6 विकल्प)",
+                title: "8. इन्वेस्टमेंट (Investment)",
+                subtitle: "उच्च ब्याज दर वाले फिक्स्ड डिपॉजिट (FD), प्रमुख म्यूचुअल फंड SIP और सुरक्षित वित्तीय निवेश विकल्पों के साथ अपनी संपत्ति बढ़ाएं।",
+                items: [
+                    {
+                        tag: "01 • हाई-रिटर्न डिजिटल FD",
+                        tagColor: "bg-teal-100 text-teal-800",
+                        bank: "BharatPe (RBI Regulated Bank Partners)",
+                        name: "BHARATPE FIXED DEPOSIT",
+                        description: "RBI द्वारा विनियमित बैंकों के साथ साझेदारी में उच्च ब्याज दर प्रदान करने वाला 100% डिजिटल फिक्स्ड डिपॉजिट (FD) विकल्प।",
+                        features: [
+                            "पारंपरिक बचत खातों की तुलना में आकर्षक FD ब्याज दरें",
+                            "DICGC नियमों के अनुसार ₹5 लाख तक जमा बीमा सुरक्षा (संबंधित बैंक के तहत)",
+                            "बिना नया बैंक खाता खोले ऑनलाइन निवेश और आसान निकासी"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | न्यूनतम निवेश: ₹1,000 से शुरू | CIBIL: आवश्यक नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड और बचत बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/fg/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "02 • अग्रणी म्यूचुअल फंड हाउस",
+                        tagColor: "bg-orange-100 text-orange-800",
+                        bank: "ICICI Prudential AMC (SEBI Registered)",
+                        name: "ICICI PRUDENTIAL MUTUAL FUND",
+                        description: "देश के प्रमुख फंड हाउस ICICI Prudential Mutual Fund के इक्विटी, हाइब्रिड और डेट फंड्स में मासिक SIP या लम्पसम निवेश करें।",
+                        features: [
+                            "₹100 / ₹500 की छोटी मासिक SIP से दीर्घकालिक संपत्ति निर्माण",
+                            "अनुभवी फंड मैनेजर्स द्वारा संचालित विविध म्यूचुअल फंड योजनाएं",
+                            "म्यूचुअल फंड निवेश बाजार जोखिमों के अधीन हैं; योजना दस्तावेज़ पढ़ें"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | निवेश शुरुआत: ₹100 / ₹500 SIP | CIBIL: आवश्यक नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड (KYC पूर्ण), बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/ct/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "03 • FD-आधारित क्रेडिट व बचत",
+                        tagColor: "bg-amber-100 text-amber-800",
+                        bank: "SBM Bank India (Novio)",
+                        name: "SBM NOVIO CREDIT CARD",
+                        description: "SBM Bank India में फिक्स्ड डिपॉजिट (FD) पर सुरक्षित ब्याज अर्जित करते हुए साथ में सिक्योर्ड क्रेडिट कार्ड का दोहरा लाभ पाएं।",
+                        features: [
+                            "आपकी FD राशि पर बैंक नियमों के अनुसार सुरक्षित ब्याज अर्जन",
+                            "FD के विरुद्ध क्रेडिट लिमिट और UPI/ऑनलाइन खर्च पर रिवॉर्ड्स",
+			    "100% डिजिटल KYC और पारदर्शी प्रक्रिया",
+                            "100% डिजिटल KYC और पारदर्शी प्रक्रिया"
+                        ],
+                        eligibility: "आयु: 18-70 वर्ष | पात्रता: FD आधारित | CIBIL: नया/कम स्कोर मान्य | दस्तावेज़: PAN कार्ड, आधार कार्ड व बचत खाता।",
+                        applyLink: "https://sales.gromo.in/qb/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "04 • ग्रोथ व टैक्स-सेविंग फंड्स",
+                        tagColor: "bg-rose-100 text-rose-800",
+                        bank: "Axis Mutual Fund (SEBI Registered)",
+                        name: "AXIS MUTUAL FUND",
+                        description: "Axis Mutual Fund की लार्ज-कैप, मिड-कैप, स्मॉल-कैप और ELSS टैक्स-सेविंग योजनाओं में व्यवस्थित SIP निवेश करें।",
+                        features: [
+                            "धारा 80C के तहत टैक्स बचत के लिए ELSS व ग्रोथ फंड विकल्प",
+                            "आसान ऑनलाइन SIP सेटअप और ऑटो-डेबिट सुविधा",
+                            "बाजार जोखिमों के अधीन; निवेश से पहले SID/KIM अवश्य पढ़ें"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | निवेश शुरुआत: ₹500 मासिक SIP | CIBIL: आवश्यक नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड, बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/af/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "05 • भारत का सबसे अनुभवी AMC",
+                        tagColor: "bg-blue-100 text-blue-800",
+                        bank: "UTI Mutual Fund (SEBI Registered)",
+                        name: "UTI MUTUAL FUND",
+                        description: "दशकों के भरोसे वाले UTI Mutual Fund के इंडेक्स फंड्स, इक्विटी और रिटायरमेंट प्लान्स में सुरक्षित डिजिटल निवेश करें।",
+                        features: [
+                            "निफ्टी 50 इंडेक्स फंड्स, फ्लेक्सी-कैप और हाइब्रिड फंड विकल्प",
+                            "कम खर्च अनुपात (Expense Ratio) और पारदर्शी पोर्टफोलियो",
+                            "निवेश बाजार जोखिमों के अधीन हैं; योजना दस्तावेज़ पढ़ें"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | निवेश शुरुआत: ₹500 मासिक SIP | CIBIL: आवश्यक नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड, बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/ui/UFJLjiWZRq"
+                    },
+                    {
+                        tag: "06 • स्मॉल फाइनेंस बैंक उच्च ब्याज FD",
+                        tagColor: "bg-emerald-100 text-emerald-800",
+                        bank: "Equitas Small Finance Bank",
+                        name: "EQUITAS FD",
+                        description: "Equitas Small Finance Bank का फिक्स्ड डिपॉजिट — वरिष्ठ नागरिकों के लिए अतिरिक्त ब्याज लाभ और निश्चित रिटर्न के साथ।",
+                        features: [
+                            "आकर्षक निश्चित ब्याज दरें और वरिष्ठ नागरिकों के लिए अतिरिक्त दर लाभ",
+                            "DICGC के अंतर्गत ₹5 लाख तक जमा बीमा सुरक्षा",
+                            "100% ऑनलाइन वीडियो KYC से कुछ ही मिनटों में FD बुकिंग"
+                        ],
+                        eligibility: "आयु: 18+ वर्ष | न्यूनतम जमा: ₹5,000+ | CIBIL: आवश्यक नहीं | दस्तावेज़: PAN कार्ड, आधार कार्ड (OTP लिंक) व बैंक खाता।",
+                        applyLink: "https://sales.gromo.in/ef/UFJLjiWZRq"
+                    }
+                ]
+            }
+        };
+
+        // Sync all Credit Score Check Links with CREDIT_SCORE_CHECK_URL
+        function syncCreditScoreLinks() {
+            const headerScoreLink = document.getElementById('credit-score-link');
+            if (headerScoreLink) {
+                headerScoreLink.href = CREDIT_SCORE_CHECK_URL;
+            }
+            document.querySelectorAll('[data-credit-score-url]').forEach(el => {
+                el.href = CREDIT_SCORE_CHECK_URL;
+            });
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Navigate smoothly to Home sections even if user is inside a Catalog View
+        function navigateToSection(sectionId) {
+            switchView('home');
+            if (sectionId === 'top') {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+            setTimeout(() => {
+                const el = document.getElementById(sectionId);
+                if (el) {
+                    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }, 60);
+        }
+
+        // Switch to Home View
+        function switchView(viewName) {
+            document.querySelectorAll('.view-section').forEach(section => section.classList.remove('active'));
+            if (viewName === 'home') {
+                document.getElementById('view-home').classList.add('active');
+            }
+        }
+
+        // Interactive Quick Eligibility Checker Logic
+        function checkQuickEligibility() {
+            const age = document.getElementById('eligAge').value;
+            const emp = document.getElementById('eligEmp').value;
+            const income = document.getElementById('eligIncome').value;
+            const cibil = document.getElementById('eligCibil').value;
+
+            const ageLabel = document.getElementById('eligAge').selectedOptions[0].text;
+            const empLabel = document.getElementById('eligEmp').selectedOptions[0].text;
+            const incLabel = document.getElementById('eligIncome').selectedOptions[0].text;
+            const cibLabel = document.getElementById('eligCibil').selectedOptions[0].text;
+
+            const recommendations = [];
+
+            // Always eligible baseline digital accounts for 18+
+            recommendations.push({ cat: 'sa', label: '3. सेविंग बैंक A/C (Kotak / Airtel / Jio)', badge: '100% पात्र' });
+            recommendations.push({ cat: 'demat', label: '4. डिमैट अकाउंट (Angel One / Upstox)', badge: '100% पात्र' });
+            recommendations.push({ cat: 'invest', label: '8. इन्वेस्टमेंट (BharatPe FD / Mutual Funds)', badge: '100% पात्र' });
+
+            // Secured Card for 18+ regardless of low/new CIBIL or low income
+            recommendations.push({ cat: 'secured', label: '2. सिक्योर्ड कार्ड (SBM Novio / IDFC Hello / Axis FD)', badge: 'आसान अप्रूवल' });
+
+            // Age 21-60 & Income >= 15k checks
+            const isAdult21to60 = (age === '21-60');
+            const hasIncome15kPlus = (income === '15k-25k' || income === '25k-50k' || income === '50k+');
+            const hasGoodCibil = (cibil === '725+');
+            const hasFairCibil = (cibil === '650-720' || cibil === '725+');
+
+            if (isAdult21to60 && hasIncome15kPlus && hasGoodCibil && emp !== 'student') {
+                recommendations.unshift({ cat: 'cc', label: '1. क्रेडिट कार्ड (सभी 14 प्रमुख कार्ड्स)', badge: 'उच्च पात्रता' });
+            } else if (isAdult21to60 && hasIncome15kPlus && emp !== 'student') {
+                recommendations.unshift({ cat: 'cc', label: '1. क्रेडिट कार्ड (Axis Neo / RuPay / प्री-अप्रूव्ड)', badge: 'समीक्षा योग्य' });
+            }
+
+            if (isAdult21to60 && hasIncome15kPlus && hasFairCibil && emp !== 'student') {
+                recommendations.push({ cat: 'ploan', label: '5. पर्सनल लोन (Moneyview / KreditBee / Hero / IDFC)', badge: 'पात्र' });
+                recommendations.push({ cat: 'cline', label: '7. क्रेडिट लाइन (Bajaj Insta EMI / HDFC / BharatPe)', badge: 'पात्र' });
+            }
+
+            if (isAdult21to60 && (emp === 'business' || emp === 'self') && (income === '25k-50k' || income === '50k+') && hasFairCibil) {
+                recommendations.push({ cat: 'bloan', label: '6. बिजनेस लोन (ClickPe - Muthoot Finance)', badge: 'बिजनेस पात्र' });
+            }
+
+            document.getElementById('eligResultHeading').textContent =
+                `आपकी प्रोफाइल (${ageLabel}, ${empLabel}, ${incLabel}, CIBIL: ${cibLabel}) के लिए अनुशंसित उत्पाद:`;
+
+            const container = document.getElementById('eligResultCards');
+            container.innerHTML = recommendations.map(rec => `
+                <button type="button" onclick="openCatalog('${rec.cat}')" class="inline-flex items-center gap-2 bg-indigo-50 hover:bg-indigo-600 text-slate-950 hover:text-white border border-indigo-200 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition shadow-2xs">
+                    <span>${rec.label}</span>
+                    <span class="bg-emerald-600 text-white text-[10px] px-2 py-0.5 rounded-full">${rec.badge}</span>
+                    <i class="fas fa-arrow-right text-xs"></i>
+                </button>
+            `).join('');
+        }
+
+        // Open Referral Modal if link is still a placeholder
+        function handleApplyClick(event, link, productName) {
+            if (link.startsWith('#gromo-link')) {
+                event.preventDefault();
+                document.getElementById('modalProductTitle').textContent = productName;
+                document.getElementById('modalLinkCode').textContent = link;
+                const waText = encodeURIComponent(`नमस्ते देवेश जी (RYP-FIN-SATHI), कृपया मुझे "${productName}" का आधिकारिक GroMo आवेदन लिंक भेजें।`);
+                document.getElementById('modalWaDirect').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+                document.getElementById('referralModal').classList.remove('hidden');
+            }
+        }
+
+        function closeReferralModal() {
+            document.getElementById('referralModal').classList.add('hidden');
+        }
+
+        // Open Dedicated Catalog View for Any of the 8 Categories
+        function openCatalog(categoryKey) {
+            const data = catalogs[categoryKey];
+            if (!data) {
+                switchView('home');
+                return;
+            }
+
+            document.getElementById('catalog-badge').textContent = data.badge;
+            document.getElementById('catalog-title').textContent = data.title;
+            document.getElementById('catalog-subtitle').textContent = data.subtitle;
+
+            // Highlight active pill
+            document.querySelectorAll('.cat-pill').forEach(pill => {
+                if (pill.getAttribute('data-cat') === categoryKey) {
+                    pill.classList.remove('bg-slate-200', 'text-slate-800');
+                    pill.classList.add('bg-indigo-600', 'text-white');
+                } else {
+                    pill.classList.remove('bg-indigo-600', 'text-white');
+                    pill.classList.add('bg-slate-200', 'text-slate-800');
+                }
+            });
+
+            const container = document.getElementById('catalog-items-container');
+            container.innerHTML = data.items.map(item => {
+                const waMessage = encodeURIComponent(`नमस्ते देवेश जी (RYP-FIN-SATHI), मुझे "${item.name}" (${data.title}) के बारे में जानकारी और आवेदन सहायता चाहिए।`);
+                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waMessage}`;
+                const safeName = item.name.replace(/'/g, "\\'");
+
+                const featuresHtml = item.features.map(feat => `
+                    <li class="flex items-start text-sm text-slate-700">
+                        <i class="fas fa-check-circle text-emerald-600 mt-1 mr-2.5 shrink-0"></i>
+                        <span>${feat}</span>
+                    </li>
+                `).join('');
+
+                return `
+                    <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                <span class="${item.tagColor} text-xs font-extrabold px-3 py-1 rounded-full">${item.tag}</span>
+                                <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg">${item.bank}</span>
+                            </div>
+
+                            <h3 class="text-xl font-extrabold text-slate-900 mb-2">${item.name}</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">${item.description}</p>
+
+                            <ul class="space-y-2.5 mb-4 bg-slate-50/90 p-4 rounded-2xl border border-slate-100">
+                                ${featuresHtml}
+                            </ul>
+
+                            <!-- Expandable Eligibility & Documents Section -->
+                            <details class="mb-5 bg-amber-50/70 border border-amber-200/80 rounded-2xl px-4 py-2.5 group">
+                                <summary class="cursor-pointer text-xs sm:text-sm font-bold text-amber-900 flex items-center justify-between">
+                                    <span><i class="fas fa-clipboard-check text-amber-600 mr-2"></i>पात्रता और दस्तावेज़ देखें (Eligibility & Docs)</span>
+                                    <i class="fas fa-chevron-down text-xs text-amber-700"></i>
+                                </summary>
+                                <p class="text-xs text-slate-700 mt-2 pt-2 border-t border-amber-200/60 leading-relaxed">
+                                    ${item.eligibility}
+                                </p>
+                            </details>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3 pt-4 border-t border-slate-100">
+                            <a href="${item.applyLink}" onclick="handleApplyClick(event, '${item.applyLink}', '${safeName}')" target="_blank" rel="noopener" class="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-xl text-center text-sm shadow transition flex items-center justify-center">
+                                <span>अभी आवेदन करें</span>
+                                <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                            </a>
+                            <a href="${waUrl}" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-4 rounded-xl text-center text-sm shadow transition flex items-center justify-center">
+                                <i class="fab fa-whatsapp mr-2 text-lg"></i>
+                                <span>WhatsApp सहायता</span>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            document.querySelectorAll('.view-section').forEach(section => section.classList.remove('active'));
+            document.getElementById('view-catalog').classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Handle Lead Form Submission
+        function handleLeadFormSubmit(event) {
+            event.preventDefault();
+            try {
+                const name = document.getElementById('leadName').value.trim();
+                const phone = document.getElementById('leadPhone').value.trim();
+                const city = document.getElementById('leadCity').value.trim() || "रायपुर, छत्तीसगढ़";
+                const product = document.getElementById('leadProduct').value;
+
+                const text = `नमस्ते देवेश जी (RYP-FIN-SATHI), मेरा नाम ${name} (${city}) है। मुझे "${product}" के लिए जानकारी व सहायता चाहिए। मेरा मोबाइल नंबर ${phone} है।`;
+                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+                document.getElementById('leadConfirmationText').textContent = `नाम: ${name} | मोबाइल: ${phone} | शहर: ${city} | उत्पाद: ${product}`;
+                document.getElementById('leadWaLink').href = waUrl;
+                document.getElementById('leadConfirmationBox').classList.remove('hidden');
+
+                window.open(waUrl, '_blank', 'noopener');
+            } catch (err) {
+                console.error("Error submitting lead form:", err);
+            }
+        }
+
+        // Initialize on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            syncCreditScoreLinks();
+            checkQuickEligibility();
+        });
+    </script>
+</body>
+</html>
